@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Engineering &amp; Interactive Web Portfolio</title>
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --surface: #ffffff;
+      --border: #e3e1da;
+      --ink: #141413;
+      --ink-2: #52524e;
+      --ink-3: #787772;
+      --accent: #0f4c81;
+      --accent-hover: #0a365c;
+      --sans: 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --serif: Georgia, 'Times New Roman', serif;
+      --mono: 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    .container { max-width: 1020px; margin: 0 auto; padding: 56px 24px 88px; }
+
+    .hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 36px; padding-bottom: 36px; border-bottom: 1px solid var(--border); align-items: end; }
+    .hero h1 { font-family: var(--serif); font-size: clamp(30px, 4.2vw, 44px); font-weight: 600; letter-spacing: -0.025em; line-height: 1.12; margin: 0; }
+    .hero-meta { font-size: 14px; color: var(--ink-2); }
+    .hero-meta p { margin: 0 0 12px; }
+    .hero-links { display: flex; gap: 16px; font-size: 13.5px; font-weight: 600; }
+    .hero-links a { color: var(--accent); text-decoration: none; }
+    .hero-links a:hover { text-decoration: underline; }
+
+    .section-title { font-size: 13px; font-weight: 600; color: var(--ink-3); margin: 40px 0 16px; }
+
+    .project-list { display: flex; flex-direction: column; border-top: 1px solid var(--border); }
+    .project-row { display: grid; grid-template-columns: 1.3fr 1.6fr auto; gap: 28px; padding: 26px 0; border-bottom: 1px solid var(--border); align-items: start; }
+    .project-name { font-size: 19px; font-weight: 650; letter-spacing: -0.015em; margin: 0 0 6px; }
+    .project-type { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
+    .project-desc { margin: 0 0 10px; font-size: 14.5px; color: var(--ink-2); }
+    .project-stack { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
+    .project-actions { display: flex; flex-direction: column; gap: 8px; min-width: 148px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 8px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; text-decoration: none; border: 1px solid var(--border); background: var(--surface); color: var(--ink); transition: border-color 120ms ease, background 120ms ease; }
+    .btn:hover { border-color: #b8b5ac; background: #fafaf8; }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+    .capabilities { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--border); }
+    .cap h3 { margin: 0 0 6px; font-size: 15px; font-weight: 650; }
+    .cap p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+
+    @media (max-width: 780px) {
+      .hero, .project-row, .capabilities { grid-template-columns: 1fr; gap: 14px; }
+      .project-actions { flex-direction: row; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header class="hero">
+    <h1>Full-Stack Utilities, Interactive Canvas Apps &amp; Applied ML</h1>
+    <div class="hero-meta">
+      <p>Selected production builds: zero-dependency Python desktop tools, 60fps HTML5 Canvas engines, and multi-stage time-series pipelines.</p>
+      <div class="hero-links">
+        <a href="UPWORK-GUIDE.md">Upwork Setup Guide</a>
+        <a href="04-Industrial-ML-Pipeline/index.html">ML Case Study</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="section-title">Selected Work</div>
+  <section class="project-list">
+    <article class="project-row">
+      <div>
+        <h2 class="project-name">Pinball Heist</h2>
+        <div class="project-type">Interactive HTML5 Canvas Engine</div>
+      </div>
+      <div>
+        <p class="project-desc">Zero-dependency HTML5 Canvas 2D arcade physics game with a custom 1/120s swept-collision solver, procedural WebAudio synthesis, 16x9 + 9x16 responsive layouts, and CrazyGames SDK v3 integration.</p>
+        <div class="project-stack">JavaScript · HTML5 Canvas 2D · WebAudio API · Node Test Runner</div>
+      </div>
+      <div class="project-actions">
+        <a class="btn btn-primary" href="01-Pinball-Heist/Pinball-Heist.html">Play Live Build</a>
+        <a class="btn" href="01-Pinball-Heist/README.md">Architecture</a>
+      </div>
+    </article>
+
+    <article class="project-row">
+      <div>
+        <h2 class="project-name">Purrgrid Bay</h2>
+        <div class="project-type">Deterministic Puzzle &amp; Solver Suite</div>
+      </div>
+      <div>
+        <p class="project-desc">Tactical grid puzzle game backed by a deterministic state engine, automated 5,000-playout funnel simulator, and multi-target single-file bundler.</p>
+        <div class="project-stack">JavaScript · Deterministic Solver · Automated QA · HTML5</div>
+      </div>
+      <div class="project-actions">
+        <a class="btn btn-primary" href="02-Purrgrid-Bay/Purrgrid-Bay.html">Play Live Build</a>
+        <a class="btn" href="02-Purrgrid-Bay/README.md">Documentation</a>
+      </div>
+    </article>
+
+    <article class="project-row">
+      <div>
+        <h2 class="project-name">AI Space Cleaner</h2>
+        <div class="project-type">Windows System Utility &amp; Local Web UI</div>
+      </div>
+      <div>
+        <p class="project-desc">Zero-dependency Python standard library disk analyzer for AI runtimes, npm/pip/uv/Hugging Face caches, and build artifacts. Features 7-tier risk isolation, CSRF-protected loopback API, JSONL audit logs, and headless CLI mode.</p>
+        <div class="project-stack">Python 3.10+ · Win32 ctypes · Vanilla JS/CSS · 37 Unit Tests</div>
+      </div>
+      <div class="project-actions">
+        <a class="btn btn-primary" href="03-AI-Space-Cleaner/README.md">View Utility</a>
+        <a class="btn" href="03-AI-Space-Cleaner/web/index.html">Inspect UI</a>
+      </div>
+    </article>
+
+    <article class="project-row">
+      <div>
+        <h2 class="project-name">Industrial ML Pipeline</h2>
+        <div class="project-type">Time-Series &amp; Graph Forecasting</div>
+      </div>
+      <div>
+        <p class="project-desc">Multi-stage Python modeling pipeline for inter-well connectivity and post-stimulation yield forecasting, combining 1D-CNN curve encoders, spatial well-pair graphs, and isotonic residual calibration.</p>
+        <div class="project-stack">Python · Time-Series · Graph Features · Calibration</div>
+      </div>
+      <div class="project-actions">
+        <a class="btn btn-primary" href="04-Industrial-ML-Pipeline/index.html">Open Case Study</a>
+        <a class="btn" href="04-Industrial-ML-Pipeline/README.md">Benchmark CLI</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="capabilities">
+    <div class="cap">
+      <h3>Python Automation &amp; Utilities</h3>
+      <p>Local desktop tools, file/cache analyzers, CLI pipelines, and zero-dependency standard-library services with clean web dashboards.</p>
+    </div>
+    <div class="cap">
+      <h3>Interactive Web &amp; Canvas</h3>
+      <p>High-framerate HTML5 Canvas 2D applications, custom physics, procedural WebAudio, and responsive single-file deployments.</p>
+    </div>
+    <div class="cap">
+      <h3>Applied Machine Learning</h3>
+      <p>End-to-end tabular, time-series, and graph feature engineering, model ensembling, and reproducible validation harnesses.</p>
+    </div>
+  </section>
+</div>
+</body>
+</html>

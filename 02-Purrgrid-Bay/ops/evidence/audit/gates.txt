@@ -1,0 +1,192 @@
+Node v24.22.3
+
+$ node tools/check.cjs
+{
+  V: {
+    runs: 120,
+    steps: 393,
+    oneStart: 0,
+    unique: 33,
+    greedy: 42,
+    totalStarts: 597,
+    good: 577,
+    max: 8,
+    min: 2
+  },
+  S: {
+    runs: 12,
+    steps: 109,
+    oneStart: 12,
+    unique: 8,
+    greedy: 0,
+    totalStarts: 51,
+    good: 12,
+    max: 11,
+    min: 8
+  },
+  N: {
+    runs: 371,
+    steps: 1783,
+    oneStart: 26,
+    unique: 68,
+    greedy: 32,
+    totalStarts: 1799,
+    good: 1468,
+    max: 8,
+    min: 3
+  }
+}
+exit 0
+
+$ node --test
+Cadence trace 2285 8b67a74259ea7cfef8138c28369d1e84d1b72df1aead1dba0af1d7ec0f90c458
+✔ 60, 144 and 165 Hz synthetic refresh timelines replay the same states (118.2909ms)
+✔ UTC claim, no duplicate after reload, token days and extra once (5.9124ms)
+✔ Missions rotate on UTC day, award automatically once and persist (1.5883ms)
+✔ Purchases preserve achievement stars and ownership (0.8419ms)
+✔ One free hint per early board and no negative balance (0.9263ms)
+✔ Payouts count each endless delivery once even after rewind (0.9686ms)
+✔ Rapid duplicate taps cannot commit twice and a second gesture is buffered only once (3.5427ms)
+✔ Group size feedback thresholds (0.6105ms)
+✔ R09 barnacle holds until edge contact and breaks before drift (3.8932ms)
+✔ R10 simultaneous twin dock arrivals count separately (3.199ms)
+✔ R11 wrong colors stay on board even at the bottom (0.5826ms)
+✔ R12 buoy moves with its token then reverses future tides once (0.4864ms)
+✔ R13 seeded runs and exhausted retries always deliver a verified board (1813.9386ms)
+✔ building offline first preserves all nine full-build reward labels (121.498ms)
+✔ No SDK or ad code in basic, only SDK v3 in ads-off, full includes both (132.7372ms)
+✔ Only post V03 breaks qualify, with no district or time gate (5.1474ms)
+✔ Rewarded continue offered or viewed excludes a midgame at that break (0.8124ms)
+✔ Adblock and unavailable SDK keep requests disabled (0.6939ms)
+✔ No fill, cooldown, timeout and late duplicates never pay or double unlock (14.7174ms)
+✔ No ad while playing, mute only on adStarted, deduplicate lifecycle (1.4709ms)
+✔ Cloud saves debounce and preserve synchronous local fallback (0.9142ms)
+✔ stars depend only on moves (3.3863ms)
+✔ R14 only a proven refill can be offered once (39.7727ms)
+✔ R15 skip charges once and grants no medal (1.9349ms)
+✔ R16 a nudge must start a proven path (2.8102ms)
+Worst cold solve N07 535.32 ms
+✔ R01 adjacency and hollow square (2.7912ms)
+✔ R02 overlapping loops give one capped refund (1.6464ms)
+✔ R03 original V03 D2 loses and undo restores (6.9661ms)
+✔ R04 last charge delivery wins (0.8506ms)
+✔ R05 sequential deliveries (1.0577ms)
+✔ R06 S01 Storm restrictions and three cores (2.8055ms)
+✔ R07 reefs and last two deliveries (1.4785ms)
+✔ R08 UTC retry captures day (5.6004ms)
+✔ All route prefixes remain winnable (5449.8582ms)
+✔ A capped search never poisons a later answer (21.6877ms)
+✔ 53 UTC weeks are unique and Saturday plus Sunday take the top two bands (3.9557ms)
+✔ migrate v2 without touching the original (5.2323ms)
+✔ Storage errors preserve progress in memory (1.2357ms)
+✔ UTC streak and first clear reward are idempotent (0.3664ms)
+✔ v4 converts only unspent v3 stars once and preserves ownership, settings and streak (2.7339ms)
+ℹ tests 40
+ℹ suites 0
+ℹ pass 40
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6357.305
+exit 0
+
+$ node tools/funnel.cjs
+503 levels x 5000 playouts; 0 violations
+exit 0
+
+$ node tools/reproof.cjs
+exit 0
+data/levels.json byte-identical: true
+data/proofs.json byte-identical: true
+
+$ node tools/fonts.cjs
+en OK OK
+es OK OK
+pt OK OK
+fr OK OK
+de OK OK
+tr şİğŞ OK
+ru ПриключенЭсптЗадяБзоцКгьНйвСДОмГжХыЦщЮВМуфбшЯАхРЛИУёФЕ ПриключенЭсптЗадяБзоцКгьНйвСДОмГжХыЦщЮВМуфбшЯАхРЛИУёФЕ
+it OK OK
+pl ńćźśęążŚŻ OK
+exit 0
+
+$ node tools/build.cjs --target=crazygames --ads=off
+crazygames-basic 427691 bytes
+exit 0
+
+$ node tools/preflight.cjs dist/crazygames-basic --target=crazygames-basic
+crazygames-basic 427691 bytes cfdf4134537d9f6affc37e29f02cac16be4c086b8e73b0afc98a64179bdab65e
+exit 0
+
+$ node tools/build.cjs --target=crazygames --ads=on
+crazygames-full 435292 bytes
+exit 0
+
+$ node tools/preflight.cjs dist/crazygames-full --target=crazygames-full
+crazygames-full 435292 bytes 6e2014766f6cb03e4d2d6b7a270629cfcb3b353a98699e2521357104adfc6bd2
+exit 0
+
+$ node tools/build.cjs --debug
+debug 429416 bytes
+exit 0
+
+$ node tools/build.cjs
+basic 427358 bytes
+exit 0
+
+$ node tools/preflight.cjs dist/basic
+basic 427358 bytes 1f78a43a6ceb5397bd5d99c39456894208fd9e323ecf10ea29d47c816ff7bd93
+exit 0
+
+$ node tools/browser.cjs
+chrome English in zh-CN, 503 runs, moves 2285 mouse/touch/keyboard, settings, assists, retry, save, animation PASS
+msedge English in zh-CN, 503 runs, moves 2285 mouse/touch/keyboard, settings, assists, retry, save, animation PASS
+exit 0
+
+$ node tools/flows.cjs
+Debug CSV, failure rewind, Expert, v3, shop, Endless, reset, harbor, cats, share and daily reward passed
+exit 0
+
+$ node tools/screens.cjs
+21 layouts and 12 screenshots passed
+exit 0
+
+$ node tools/layouts.cjs
+HUD screens 14 per locale. Longest fr []
+exit 0
+
+$ node tools/locales.cjs
+exit 0
+
+$ node tools/edgecases.cjs
+Storage rejection + malformed and newer saves + drag cancellation + UTC rollover passed.
+exit 0
+
+$ node tools/sdk-smoke.cjs
+Chrome simulated SDK: off, adblock, outage, no-fill, five placements, break pacing, banner cleanup passed
+exit 0
+
+$ node tools/audio.cjs
+Chrome S01 peak 0.17265763878822327
+exit 0
+
+$ node tools/release.cjs --soak
+10 cold ms 581 588 588 589 595 602 603 607 877 1162 median 598.5
+Nested path, rotation, keyboard passed
+After 30 { heap: 4574976, documents: 3, nodes: 1532, jsEventListeners: 88 }
+After 60 { heap: 4605600, documents: 3, nodes: 1532, jsEventListeners: 88 }
+After 90 { heap: 4613284, documents: 3, nodes: 1532, jsEventListeners: 88 }
+After 120 { heap: 4669548, documents: 3, nodes: 1532, jsEventListeners: 88 }
+After 150 { heap: 4711232, documents: 3, nodes: 1532, jsEventListeners: 88 }
+After 180 { heap: 4713724, documents: 3, nodes: 1532, jsEventListeners: 88 }
+After 210 { heap: 4739804, documents: 3, nodes: 1532, jsEventListeners: 88 }
+After 240 { heap: 4741388, documents: 3, nodes: 1532, jsEventListeners: 88 }
+After 270 { heap: 4773760, documents: 3, nodes: 1532, jsEventListeners: 88 }
+After 300 { heap: 4782156, documents: 3, nodes: 1532, jsEventListeners: 88 }
+exit 0
+
+$ node tools/frames.cjs
+Chrome 4x frame sample 352 fps 40.1 p95 ms 50.100000000000364 max ms 666.5 gaps > 20ms 38
+exit 0

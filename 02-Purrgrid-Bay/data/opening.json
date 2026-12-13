@@ -1,0 +1,739 @@
+{
+  "legacy": [
+    {
+      "rows": [
+        "BBXCC",
+        "BAABB",
+        "BACBC",
+        "BAABB",
+        "ABCBC"
+      ],
+      "port": 2,
+      "energy": 3,
+      "tide": "D",
+      "id": "V01",
+      "par": 2,
+      "route": [
+        6,
+        17
+      ]
+    },
+    {
+      "rows": [
+        "BCAAB",
+        "ACCXB",
+        "CCCAA",
+        "CCCBC",
+        "AAACC"
+      ],
+      "port": 3,
+      "energy": 4,
+      "tide": "D",
+      "id": "V02",
+      "par": 3,
+      "route": [
+        13,
+        19,
+        19
+      ]
+    },
+    {
+      "rows": [
+        "CBBXB",
+        "AAACB",
+        "BAACB",
+        "ACBCC",
+        "ACAAA"
+      ],
+      "port": 3,
+      "energy": 1,
+      "tide": "D",
+      "id": "V03",
+      "par": 3,
+      "route": [
+        5,
+        8,
+        22
+      ]
+    },
+    {
+      "rows": [
+        "BBXBC",
+        "CBBAB",
+        "CAACB",
+        "CBCAA",
+        "CBCCA"
+      ],
+      "port": 2,
+      "energy": 2,
+      "tide": "D",
+      "id": "V04",
+      "par": 4,
+      "route": [
+        18,
+        17,
+        16,
+        21
+      ]
+    },
+    {
+      "rows": [
+        "CDXDA",
+        "DDDBA",
+        "CCBDC",
+        "BCCCD",
+        "CDDAA"
+      ],
+      "port": 2,
+      "energy": 4,
+      "tide": "D",
+      "id": "V05",
+      "par": 4,
+      "route": [
+        10,
+        18,
+        17,
+        10
+      ]
+    },
+    {
+      "rows": [
+        "ABBBC",
+        "BBXDC",
+        "AADBA",
+        "DAAAB",
+        "ABBCC"
+      ],
+      "port": 2,
+      "energy": 4,
+      "tide": "D",
+      "id": "V06",
+      "par": 4,
+      "route": [
+        10,
+        18,
+        17,
+        10
+      ]
+    },
+    {
+      "rows": [
+        "DABCAD",
+        "CABXBD",
+        "DDCABD",
+        "CBDDDA",
+        "BCDBAA",
+        "CCDCCB"
+      ],
+      "port": 3,
+      "energy": 3,
+      "tide": "D",
+      "id": "V07",
+      "par": 5,
+      "route": [
+        10,
+        20,
+        21,
+        19,
+        25
+      ]
+    },
+    {
+      "rows": [
+        "DCCXCB",
+        "ABBDAB",
+        "DDBCAB",
+        "DCABDD",
+        "ADDACA",
+        "BCADAD"
+      ],
+      "port": 3,
+      "energy": 5,
+      "tide": "D",
+      "id": "V08",
+      "par": 5,
+      "route": [
+        25,
+        13,
+        20,
+        26,
+        27
+      ]
+    },
+    {
+      "rows": [
+        "BDACDB",
+        "ACDBBC",
+        "BBCAXD",
+        "ACBCBA",
+        "CDDACB",
+        "BAAAAD"
+      ],
+      "port": 1,
+      "energy": 4,
+      "tide": "DL",
+      "id": "V09",
+      "par": 4,
+      "route": [
+        27,
+        33,
+        28,
+        31
+      ]
+    },
+    {
+      "rows": [
+        "ABDCDC",
+        "BDAABD",
+        "XCBBBB",
+        "ABBDDD",
+        "CCAABB",
+        "BCBBBD"
+      ],
+      "port": 3,
+      "energy": 3,
+      "tide": "DR",
+      "id": "V10",
+      "par": 5,
+      "route": [
+        10,
+        16,
+        24,
+        21,
+        28
+      ]
+    },
+    {
+      "rows": [
+        "BDXDAB",
+        "CDBAAC",
+        "CDCCBC",
+        "DBBBDC",
+        "CBCBAB",
+        "BDABDD"
+      ],
+      "port": 2,
+      "energy": 5,
+      "tide": "DDL",
+      "id": "V11",
+      "par": 5,
+      "route": [
+        14,
+        14,
+        32,
+        13,
+        32
+      ]
+    },
+    {
+      "rows": [
+        "BBDABD",
+        "DBCAXD",
+        "CABDDA",
+        "DDACAB",
+        "CADADC",
+        "ABBCAD"
+      ],
+      "port": 4,
+      "energy": 5,
+      "tide": "DDR",
+      "id": "V12",
+      "par": 5,
+      "route": [
+        15,
+        31,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "rows": [
+        "DCDDBB",
+        "CBADCB",
+        "ACADBA",
+        "BAAACX",
+        "ADCABD",
+        "CDADAA"
+      ],
+      "port": 4,
+      "energy": 4,
+      "tide": "DLD",
+      "id": "V13",
+      "par": 6,
+      "route": [
+        25,
+        2,
+        25,
+        20,
+        34,
+        20
+      ]
+    },
+    {
+      "rows": [
+        "DDADBC",
+        "DBCADC",
+        "DDBBCB",
+        "ADXBAC",
+        "ADBABA",
+        "AACDAD"
+      ],
+      "port": 3,
+      "energy": 5,
+      "tide": "DRD",
+      "id": "V14",
+      "par": 6,
+      "route": [
+        18,
+        18,
+        13,
+        21,
+        5,
+        27
+      ]
+    },
+    {
+      "rows": [
+        "CDACCA",
+        "BDACBD",
+        "ACCDCX",
+        "DBDABD",
+        "CDCBDA",
+        "ABDCCB"
+      ],
+      "port": 2,
+      "energy": 6,
+      "tide": "DLDR",
+      "id": "V15",
+      "par": 7,
+      "route": [
+        33,
+        2,
+        20,
+        13,
+        5,
+        26,
+        20
+      ]
+    },
+    {
+      "rows": [
+        "DAAXAC",
+        "CCBDBD",
+        "ABCADC",
+        "ABBBDD",
+        "DCABDC",
+        "BDDDAB"
+      ],
+      "port": 3,
+      "energy": 4,
+      "tide": "DRDL",
+      "id": "V16",
+      "par": 7,
+      "route": [
+        16,
+        31,
+        3,
+        20,
+        18,
+        19,
+        28
+      ]
+    },
+    {
+      "rows": [
+        "ACDXBC",
+        "BBCACD",
+        "ACBCB#",
+        "CDDACB",
+        "BA#AAD",
+        "AACCCB"
+      ],
+      "port": 2,
+      "energy": 5,
+      "tide": "DLDR",
+      "id": "V17",
+      "par": 6,
+      "route": [
+        19,
+        14,
+        13,
+        32,
+        15,
+        8
+      ]
+    },
+    {
+      "rows": [
+        "BAADBD",
+        "BAAADB",
+        "CDCDXA",
+        "CBA#AD",
+        "AB#BDB",
+        "DABDBD"
+      ],
+      "port": 4,
+      "energy": 6,
+      "tide": "DRDL",
+      "id": "V18",
+      "par": 7,
+      "route": [
+        0,
+        19,
+        1,
+        25,
+        1,
+        18,
+        28
+      ]
+    },
+    {
+      "rows": [
+        "DCCBDB",
+        "#CCCBD",
+        "ABXBBC",
+        "ADCBC#",
+        "CDBDBD",
+        "BCDBDB"
+      ],
+      "port": 2,
+      "energy": 3,
+      "tide": "LDRD",
+      "id": "V19",
+      "par": 6,
+      "route": [
+        19,
+        28,
+        27,
+        21,
+        14,
+        27
+      ]
+    },
+    {
+      "rows": [
+        "BCBDAB",
+        "DACBAB",
+        "BDDXDC",
+        "BADCAC",
+        "B#CD#C",
+        "CABCBA"
+      ],
+      "port": 3,
+      "energy": 6,
+      "tide": "RDLD",
+      "id": "V20",
+      "par": 6,
+      "route": [
+        12,
+        13,
+        20,
+        19,
+        13,
+        27
+      ]
+    },
+    {
+      "rows": [
+        "DBCDBB",
+        "DAXDBA",
+        "CDBBCB",
+        "BCACDA",
+        "CBCB#C",
+        "DDACBB"
+      ],
+      "port": 1,
+      "energy": 6,
+      "tide": "DLDR",
+      "id": "V21",
+      "par": 6,
+      "route": [
+        30,
+        6,
+        15,
+        34,
+        8,
+        26
+      ]
+    },
+    {
+      "rows": [
+        "BAACBC",
+        "ABCAAB",
+        "CXA#BB",
+        "CBCCBC",
+        "B#BBBC",
+        "AAAABC"
+      ],
+      "port": 3,
+      "energy": 5,
+      "tide": "DLUR",
+      "id": "V22",
+      "par": 8,
+      "route": [
+        1,
+        12,
+        18,
+        20,
+        16,
+        26,
+        16,
+        0
+      ]
+    },
+    {
+      "rows": [
+        "DBACDX",
+        "BCBBCA",
+        "CDACBC",
+        "BAC#DA",
+        "CBBAAA",
+        "ADAACC"
+      ],
+      "port": 3,
+      "energy": 6,
+      "tide": "DRUL",
+      "id": "V23",
+      "par": 6,
+      "route": [
+        23,
+        15,
+        8,
+        14,
+        26,
+        13
+      ]
+    },
+    {
+      "rows": [
+        "D#DBCX",
+        "BCADCD",
+        "DBBCBA",
+        "DCBACA",
+        "DBAB#A",
+        "ACDADC"
+      ],
+      "port": 1,
+      "energy": 7,
+      "tide": "RDLU",
+      "id": "V24",
+      "par": 7,
+      "route": [
+        17,
+        14,
+        4,
+        7,
+        13,
+        7,
+        10
+      ]
+    },
+    {
+      "rows": [
+        "CXCCCC",
+        "CCCCCB",
+        "CAABAA",
+        "XABBCA",
+        "BCACCC",
+        "ACAABA"
+      ],
+      "port": 3,
+      "energy": 3,
+      "tide": "DLDR",
+      "id": "V25",
+      "par": 5,
+      "route": [
+        13,
+        15,
+        0,
+        26,
+        27
+      ]
+    },
+    {
+      "rows": [
+        "ADDCBA",
+        "CCDXAB",
+        "CABXCB",
+        "CCAABA",
+        "DCBADB",
+        "DCADAD"
+      ],
+      "port": 4,
+      "energy": 6,
+      "tide": "DRDL",
+      "id": "V26",
+      "par": 7,
+      "route": [
+        24,
+        1,
+        18,
+        30,
+        18,
+        26,
+        5
+      ]
+    },
+    {
+      "rows": [
+        "BBDBDA",
+        "AXACCC",
+        "BDBDXB",
+        "CADCAB",
+        "BBDDDC",
+        "ABDCBD"
+      ],
+      "port": 4,
+      "energy": 6,
+      "tide": "DRD",
+      "id": "V27",
+      "par": 6,
+      "route": [
+        20,
+        27,
+        14,
+        25,
+        33,
+        15
+      ]
+    },
+    {
+      "rows": [
+        "AADABD",
+        "DDBAAD",
+        "ADXXDB",
+        "CDBBDA",
+        "CDBACD",
+        "BBCBBC"
+      ],
+      "port": 1,
+      "energy": 4,
+      "tide": "DLD",
+      "id": "V28",
+      "par": 7,
+      "route": [
+        3,
+        0,
+        0,
+        33,
+        18,
+        18,
+        20
+      ]
+    }
+  ],
+  "V03": {
+    "rows": [
+      "CBBXB",
+      "AAACB",
+      "BAACB",
+      "ACBCC",
+      "ACAAA"
+    ],
+    "port": 3,
+    "energy": 1,
+    "tide": "D",
+    "id": "V03",
+    "par": 3,
+    "route": [
+      5,
+      8,
+      22
+    ]
+  },
+  "V25": {
+    "rows": [
+      "CXCCCC",
+      "CCCCCB",
+      "CAABAA",
+      "XABBCA",
+      "BCACCC",
+      "ACAABA"
+    ],
+    "port": 3,
+    "energy": 3,
+    "tide": "DLDR",
+    "id": "V25",
+    "par": 5,
+    "route": [
+      13,
+      15,
+      0,
+      26,
+      27
+    ]
+  },
+  "S01": {
+    "rows": [
+      "BBCBAD",
+      "C##CAX",
+      "BABAAA",
+      "XDADCA",
+      "B#CXAD",
+      "AADDCA"
+    ],
+    "port": 4,
+    "energy": 8,
+    "tide": "DLDR",
+    "id": "S01",
+    "par": 8,
+    "route": [
+      30,
+      4,
+      28,
+      31,
+      27,
+      26,
+      12,
+      31
+    ]
+  },
+  "S12": {
+    "rows": [
+      "BDDCAD",
+      "XDDD#D",
+      "#ABBCA",
+      "BBCBBA",
+      "#CXABA",
+      "CDACDB"
+    ],
+    "port": 4,
+    "energy": 8,
+    "tide": "DLUDR",
+    "id": "S12",
+    "par": 11,
+    "route": [
+      5,
+      1,
+      14,
+      8,
+      32,
+      16,
+      29,
+      18,
+      13,
+      30,
+      29
+    ]
+  },
+  "loss": {
+    "rows": [
+      "BBBBC",
+      "AXAAB",
+      "CCCCB",
+      "BACCB",
+      "CCBAB"
+    ],
+    "port": 1,
+    "energy": 4,
+    "tide": "D",
+    "id": "V03",
+    "route": [
+      10,
+      16,
+      20
+    ],
+    "par": 3
+  }
+}

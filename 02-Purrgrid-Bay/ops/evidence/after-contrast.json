@@ -1,0 +1,1462 @@
+[
+  {
+    "screen": "board",
+    "size": 800,
+    "count": 60,
+    "minimum": {
+      "label": "Adventure  /  01",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "board",
+    "size": 907,
+    "count": 60,
+    "minimum": {
+      "label": "Adventure  /  01",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "board",
+    "size": 821,
+    "count": 60,
+    "minimum": {
+      "label": "Adventure  /  01",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "board",
+    "size": 1280,
+    "count": 60,
+    "minimum": {
+      "label": "Adventure  /  01",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "board",
+    "size": 1920,
+    "count": 60,
+    "minimum": {
+      "label": "South",
+      "ratio": 6.165,
+      "fg": [
+        17,
+        96,
+        96
+      ],
+      "bg": [
+        249,
+        234,
+        204
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "board",
+    "size": 390,
+    "count": 54,
+    "minimum": {
+      "label": "Adventure  /  01",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "board",
+    "size": 360,
+    "count": 48,
+    "minimum": {
+      "label": "Adventure  /  01",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "win",
+    "size": 800,
+    "count": 57,
+    "minimum": {
+      "label": "1 / 8",
+      "ratio": 5.999,
+      "fg": [
+        152,
+        67,
+        43
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "win",
+    "size": 907,
+    "count": 57,
+    "minimum": {
+      "label": "1 / 8",
+      "ratio": 5.999,
+      "fg": [
+        152,
+        67,
+        43
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "win",
+    "size": 821,
+    "count": 57,
+    "minimum": {
+      "label": "1 / 8",
+      "ratio": 5.999,
+      "fg": [
+        152,
+        67,
+        43
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "win",
+    "size": 1280,
+    "count": 57,
+    "minimum": {
+      "label": "1 / 8",
+      "ratio": 5.999,
+      "fg": [
+        152,
+        67,
+        43
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "win",
+    "size": 1920,
+    "count": 57,
+    "minimum": {
+      "label": "1 / 8",
+      "ratio": 5.999,
+      "fg": [
+        152,
+        67,
+        43
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "win",
+    "size": 390,
+    "count": 57,
+    "minimum": {
+      "label": "1 / 8",
+      "ratio": 5.999,
+      "fg": [
+        152,
+        67,
+        43
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "win",
+    "size": 360,
+    "count": 57,
+    "minimum": {
+      "label": "1 / 8",
+      "ratio": 5.999,
+      "fg": [
+        152,
+        67,
+        43
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "choice",
+    "size": 800,
+    "count": 18,
+    "minimum": {
+      "label": "Spend 10 coins",
+      "ratio": 8.354,
+      "fg": [
+        18,
+        51,
+        65
+      ],
+      "bg": [
+        255,
+        195,
+        76
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "map",
+    "size": 800,
+    "count": 135,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "map",
+    "size": 907,
+    "count": 138,
+    "minimum": {
+      "label": "30",
+      "ratio": 6.073,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        249,
+        234,
+        204
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "map",
+    "size": 821,
+    "count": 135,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "map",
+    "size": 1280,
+    "count": 138,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "map",
+    "size": 1920,
+    "count": 138,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "map",
+    "size": 390,
+    "count": 78,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "map",
+    "size": 360,
+    "count": 54,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "daily",
+    "size": 800,
+    "count": 135,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "daily",
+    "size": 907,
+    "count": 138,
+    "minimum": {
+      "label": "30",
+      "ratio": 6.073,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        249,
+        234,
+        204
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "daily",
+    "size": 821,
+    "count": 135,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "daily",
+    "size": 1280,
+    "count": 138,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "daily",
+    "size": 1920,
+    "count": 138,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "daily",
+    "size": 390,
+    "count": 105,
+    "minimum": {
+      "label": "Pier jobs",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "daily",
+    "size": 360,
+    "count": 96,
+    "minimum": {
+      "label": "Pier jobs",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "shop",
+    "size": 800,
+    "count": 108,
+    "minimum": {
+      "label": "Tile paint",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "shop",
+    "size": 907,
+    "count": 111,
+    "minimum": {
+      "label": "Sailcloth",
+      "ratio": 5.88,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        247,
+        230,
+        200
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "shop",
+    "size": 821,
+    "count": 108,
+    "minimum": {
+      "label": "Tile paint",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "shop",
+    "size": 1280,
+    "count": 168,
+    "minimum": {
+      "label": "Tile paint",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "shop",
+    "size": 1920,
+    "count": 171,
+    "minimum": {
+      "label": "Tile paint",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "shop",
+    "size": 390,
+    "count": 120,
+    "minimum": {
+      "label": "Tile paint",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "shop",
+    "size": 360,
+    "count": 90,
+    "minimum": {
+      "label": "Tile paint",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "stats",
+    "size": 800,
+    "count": 45,
+    "minimum": {
+      "label": "Harbor map",
+      "ratio": 7.569,
+      "fg": [
+        24,
+        85,
+        98
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "daily-puzzle",
+    "size": 800,
+    "count": 93,
+    "minimum": {
+      "label": "Pier jobs",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "chart",
+    "size": 800,
+    "count": 126,
+    "minimum": {
+      "label": "Pier jobs",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "storm",
+    "size": 800,
+    "count": 60,
+    "minimum": {
+      "label": "Expert  /  01",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "fail",
+    "size": 800,
+    "count": 51,
+    "minimum": {
+      "label": "Harbor map",
+      "ratio": 7.569,
+      "fg": [
+        24,
+        85,
+        98
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "fail",
+    "size": 907,
+    "count": 51,
+    "minimum": {
+      "label": "Harbor map",
+      "ratio": 7.569,
+      "fg": [
+        24,
+        85,
+        98
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "fail",
+    "size": 821,
+    "count": 51,
+    "minimum": {
+      "label": "Harbor map",
+      "ratio": 7.569,
+      "fg": [
+        24,
+        85,
+        98
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "fail",
+    "size": 1280,
+    "count": 51,
+    "minimum": {
+      "label": "Harbor map",
+      "ratio": 7.569,
+      "fg": [
+        24,
+        85,
+        98
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "fail",
+    "size": 1920,
+    "count": 51,
+    "minimum": {
+      "label": "Harbor map",
+      "ratio": 7.569,
+      "fg": [
+        24,
+        85,
+        98
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "fail",
+    "size": 390,
+    "count": 51,
+    "minimum": {
+      "label": "Harbor map",
+      "ratio": 7.569,
+      "fg": [
+        24,
+        85,
+        98
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "fail",
+    "size": 360,
+    "count": 57,
+    "minimum": {
+      "label": "Harbor map",
+      "ratio": 7.569,
+      "fg": [
+        24,
+        85,
+        98
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "album",
+    "size": 800,
+    "count": 117,
+    "minimum": {
+      "label": "Harbor map",
+      "ratio": 7.569,
+      "fg": [
+        24,
+        85,
+        98
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "help",
+    "size": 800,
+    "count": 30,
+    "minimum": {
+      "label": "Done",
+      "ratio": 8.354,
+      "fg": [
+        18,
+        51,
+        65
+      ],
+      "bg": [
+        255,
+        195,
+        76
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "settings",
+    "size": 800,
+    "count": 39,
+    "minimum": {
+      "label": "Done",
+      "ratio": 8.354,
+      "fg": [
+        18,
+        51,
+        65
+      ],
+      "bg": [
+        255,
+        195,
+        76
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "credits",
+    "size": 800,
+    "count": 15,
+    "minimum": {
+      "label": "Credits",
+      "ratio": 12.08,
+      "fg": [
+        18,
+        51,
+        65
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "confirm",
+    "size": 800,
+    "count": 12,
+    "minimum": {
+      "label": "Cancel",
+      "ratio": 8.354,
+      "fg": [
+        18,
+        51,
+        65
+      ],
+      "bg": [
+        255,
+        195,
+        76
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "restoration",
+    "size": 800,
+    "count": 60,
+    "minimum": {
+      "label": "8 / 8",
+      "ratio": 5.999,
+      "fg": [
+        152,
+        67,
+        43
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "sea",
+    "size": 800,
+    "count": 60,
+    "minimum": {
+      "label": "Endless  /  1",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "recovery",
+    "size": 800,
+    "count": 57,
+    "minimum": {
+      "label": "Adventure  /  24",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "lesson2",
+    "size": 800,
+    "count": 60,
+    "minimum": {
+      "label": "Adventure  /  02",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "lesson3",
+    "size": 800,
+    "count": 60,
+    "minimum": {
+      "label": "Adventure  /  03",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "marks",
+    "size": 800,
+    "count": 60,
+    "minimum": {
+      "label": "Adventure  /  51",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "colored-docks",
+    "size": 800,
+    "count": 57,
+    "minimum": {
+      "label": "Adventure  /  65",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "delivery",
+    "size": 800,
+    "count": 57,
+    "minimum": {
+      "label": "Adventure  /  65",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "buoy",
+    "size": 800,
+    "count": 60,
+    "minimum": {
+      "label": "Adventure  /  73",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "daily-board",
+    "size": 800,
+    "count": 60,
+    "minimum": {
+      "label": "Daily Puzzle  /  52",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "daily-win",
+    "size": 800,
+    "count": 57,
+    "minimum": {
+      "label": "00:00 UTC",
+      "ratio": 7.022,
+      "fg": [
+        133,
+        62,
+        35
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "claimed",
+    "size": 800,
+    "count": 123,
+    "minimum": {
+      "label": "Lighthouse",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "temporary",
+    "size": 800,
+    "count": 63,
+    "minimum": {
+      "label": "Adventure  /  01",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "sea-win",
+    "size": 800,
+    "count": 48,
+    "minimum": {
+      "label": "20",
+      "ratio": 7.569,
+      "fg": [
+        255,
+        243,
+        213
+      ],
+      "bg": [
+        24,
+        85,
+        98
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "hint",
+    "size": 800,
+    "count": 60,
+    "minimum": {
+      "label": "Adventure  /  04",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "hint-choice",
+    "size": 800,
+    "count": 15,
+    "minimum": {
+      "label": "Spend 80 coins",
+      "ratio": 8.354,
+      "fg": [
+        18,
+        51,
+        65
+      ],
+      "bg": [
+        255,
+        195,
+        76
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "continue-choice",
+    "size": 800,
+    "count": 15,
+    "minimum": {
+      "label": "Spend 100 coins",
+      "ratio": 8.354,
+      "fg": [
+        18,
+        51,
+        65
+      ],
+      "bg": [
+        255,
+        195,
+        76
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "skip-choice",
+    "size": 800,
+    "count": 15,
+    "minimum": {
+      "label": "Spend 150 coins",
+      "ratio": 8.354,
+      "fg": [
+        18,
+        51,
+        65
+      ],
+      "bg": [
+        255,
+        195,
+        76
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "gift-choice",
+    "size": 800,
+    "count": 18,
+    "minimum": {
+      "label": "Spend 10 coins",
+      "ratio": 8.354,
+      "fg": [
+        18,
+        51,
+        65
+      ],
+      "bg": [
+        255,
+        195,
+        76
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "shortfall",
+    "size": 800,
+    "count": 96,
+    "minimum": {
+      "label": "Sailcloth",
+      "ratio": 6.542,
+      "fg": [
+        145,
+        61,
+        45
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  },
+  {
+    "screen": "stuck",
+    "size": 800,
+    "count": 48,
+    "minimum": {
+      "label": "Harbor map",
+      "ratio": 7.569,
+      "fg": [
+        24,
+        85,
+        98
+      ],
+      "bg": [
+        255,
+        243,
+        213
+      ]
+    },
+    "failures": []
+  }
+]

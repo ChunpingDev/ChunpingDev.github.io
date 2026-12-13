@@ -1,0 +1,19 @@
+ID,Owner,Task,Hours,Depends_on,Definition_of_done
+A,Design,Run beginner and expert panels,6,Playable build,Anonymous observations and one decision per mode
+B,Design,Revise the hardest reading problem and retest,5,A,Repeated session and green board checks
+C,QA,Physical device and interruption pass,8,B,Test records with device names and browser versions
+D,Engineering,Save exceptions and load timing,5,B,Ten cold loads and safe fallback evidence
+E,Production,Title and publishing rights plus media,4,B,Approved asset ledger and accurate final cuts
+F,Release,Platform preview,4,C+D+E,Working controls and no unwanted requests in the iframe
+G,Engineering,Fix blockers and repeat tests,4,F,Archive hash and rollback check
+H,Performance,Profile animation frames on target hardware,4,Local Chrome 4x below target,Eliminate long frames and demonstrate at least 55 fps at 800x450 under 4x
+I,Localization,Review non-English UI copy and mobile fallback fonts,4,Nine packs,Native review complete for all eight translations
+J,QA,Verify cloud saves and ad interruption on the platform,3,Authorized staging host,Real callbacks match mocks with no duplicate grants
+K,Research,Measure title and thumbnail experiments,4,Real traffic,Report comparable cohorts for CTR and gameplay conversion
+L,QA,Repeat memory and motion checks on low-end devices,3,Devices available,Document heap plateau and sustained frame timings
+M,Performance,Investigate retained heap after warmup,3,Post-GC heap increased during repeated 300-board runs,Separate code caches from live objects and repeat soak
+N,QA,Validate ad callbacks and banner layout on real mobile and desktop,4,CrazyGames preview access,Verify 18px gap and no overlay or chaining with live fill
+O,Design,Test wallet and reward tuning,4,Fresh and returning players,Review skip behavior and bonus fees using coin sinks and session length
+P,QA,Validate real high-refresh input and interrupted audio,3,144 and 165 Hz devices and iOS,Reproduce the synthetic route outcomes and recover after phone calls
+Q,Analytics,Track Basic Launch KPIs without logging personal data,4,Authorized portal traffic,Compare 80 percent one-minute conversion 10 minute average and 10 to 15 percent day-one return by cover
+R,Performance,Trace cold input stall in Chrome,3,One cold buffered tap took 1965 ms,Worst wall-clock move lock including first audio activation is at most 450 ms

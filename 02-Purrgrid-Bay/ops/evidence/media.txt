@@ -1,0 +1,40 @@
+$ node tools/preview.cjs
+Recording 1920 50
+Recording 1920 64
+Recording 1920 7
+Encoding 488
+Frame 0
+Frame 1
+Frame 2
+Frame 80
+Frame 160
+Frame 240
+Frame 320
+Frame 400
+Frame 480
+Flushing
+Muxing 517
+Validating 5402484
+video/preview-wide-phase17.mp4 517 5402484 [ 1920, 1080, 17.233333 ]
+Recording 1080 50
+Recording 1080 64
+Recording 1080 7
+Encoding 508
+Frame 0
+Frame 1
+Frame 2
+Frame 80
+Frame 160
+Frame 240
+Frame 320
+Frame 400
+Frame 480
+Flushing
+Muxing 517
+Validating 5239168
+video/preview-tall-phase17.mp4 517 5239168 [ 1080, 1620, 17.233333 ]
+exit 0
+$ node tools/filmcheck17.cjs
+video/preview-wide-phase17.mp4 5402484 1920 1080 17.233333 s, no sound handler, decoded 36 seeks
+video/preview-tall-phase17.mp4 5239168 1080 1620 17.233333 s, no sound handler, decoded 36 seeks
+exit 0

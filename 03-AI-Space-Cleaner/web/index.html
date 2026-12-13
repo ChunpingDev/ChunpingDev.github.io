@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>AI Space Cleaner — Windows Disk &amp; Cache Analyzer</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/bootstrap.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="/">
+    <span class="brand-mark" aria-hidden="true">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 15h10"/><circle cx="7.5" cy="9.5" r="1"/><circle cx="11.5" cy="9.5" r="1"/></svg>
+    </span>
+    <div>
+      <span class="brand-name">AI Space Cleaner</span>
+      <small class="brand-sub">Local Storage Utility</small>
+    </div>
+  </a>
+
+  <div class="side-label">Scope</div>
+  <nav id="sideNav" aria-label="Cleanup scopes">
+    <button class="nav-item active" data-group="all">
+      <svg class="nav-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      <span>All Scopes</span>
+      <span class="nav-count" id="navAllCount">—</span>
+    </button>
+    <button class="nav-item" data-group="ai">
+      <svg class="nav-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6l2.1 2.1m0-12.8l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg>
+      <span>AI Tools</span>
+    </button>
+    <button class="nav-item" data-group="dev">
+      <svg class="nav-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      <span>Dev &amp; Models</span>
+    </button>
+    <button class="nav-item" data-group="system">
+      <svg class="nav-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      <span>Windows System</span>
+    </button>
+    <button class="nav-item" data-group="apps">
+      <svg class="nav-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+      <span>App Caches</span>
+    </button>
+    <button class="nav-item" data-group="personal">
+      <svg class="nav-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <span>Personal &amp; Large</span>
+    </button>
+    <button class="nav-item" data-group="protected">
+      <svg class="nav-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <span>Protected</span>
+    </button>
+  </nav>
+
+  <div class="side-label second">System</div>
+  <button class="nav-item subdued" data-system="storage">
+    <svg class="nav-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+    <span>Storage Settings</span>
+    <span class="external">↗</span>
+  </button>
+  <button class="nav-item subdued" data-system="disk-cleanup">
+    <svg class="nav-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M8 6V4h8v2m-9 4v10a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V10"/></svg>
+    <span>Disk Cleanup</span>
+    <span class="external">↗</span>
+  </button>
+
+  <div class="side-bottom">
+    <div class="local-indicator"><i></i>Offline · Loopback Only</div>
+    <div id="permissionLabel" class="permission">Standard User</div>
+    <button id="exitButton" class="exit-button">Quit Server</button>
+    <div class="version">Python stdlib · v1.0</div>
+  </div>
+</aside>
+
+<main class="main">
+  <header class="topbar">
+    <div class="breadcrumb">Workspace <span>/</span> <strong id="scopeTitle">All Scopes</strong></div>
+    <div class="top-actions">
+      <span id="modeBadge" class="mode-tag">Local</span>
+      <button id="refreshDisk" class="text-button">Refresh Drive</button>
+      <button id="scanSettingsButton" class="button button-outline small">Settings</button>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div>
+      <h1>Reclaim C: Drive Space</h1>
+      <p class="subtitle">Inspect AI tool caches, package stores, and build artifacts with 7-tier risk isolation.</p>
+    </div>
+  </section>
+
+  <div id="demoBanner" class="banner info-banner" hidden></div>
+
+  <section class="dashboard" aria-label="Disk and scan overview">
+    <div class="disk-card panel">
+      <div class="disk-overview">
+        <div class="disk-ring" id="diskRing">
+          <div>
+            <span class="disk-letter">C:</span>
+            <span id="diskPercent">—</span>
+          </div>
+        </div>
+        <div class="disk-copy">
+          <span class="metric-label">System Volume</span>
+          <h2 id="diskFree">Reading…</h2>
+          <div class="disk-legend">
+            <span><i class="used-dot"></i>Used <strong id="diskUsed">—</strong></span>
+            <span><i class="free-dot"></i>Total <strong id="diskTotal">—</strong></span>
+          </div>
+          <div id="diskHint" class="muted">Querying drive capacity</div>
+        </div>
+      </div>
+      <div class="disk-bottom">
+        <span id="profileLabel">User · —</span>
+        <span class="disk-status" id="diskStatus">—</span>
+      </div>
+    </div>
+
+    <div class="metric-card panel">
+      <span class="metric-label">Scanned Footprint</span>
+      <div class="metric-value" id="scannedSize">—</div>
+      <div class="metric-note" id="scanCount">Awaiting first scan</div>
+    </div>
+
+    <div class="metric-card panel">
+      <span class="metric-label">Eligible to Clean</span>
+      <div class="metric-value accent-green" id="eligibleSize">—</div>
+      <div class="metric-note">Includes high-risk items; review before deleting</div>
+    </div>
+  </section>
+
+  <section class="scan-panel panel">
+    <div class="scan-heading">
+      <div>
+        <h3 id="scanStatusTitle">Ready to analyze storage</h3>
+        <p id="scanStatusDetail">Fast scan targets AI caches, package stores, and temp folders. Deep scan also finds large files and node_modules.</p>
+      </div>
+      <div class="scan-buttons">
+        <button id="cancelButton" class="button button-outline" hidden>Stop</button>
+        <button id="deepScanButton" class="button button-outline">Deep Scan</button>
+        <button id="fastScanButton" class="button button-primary">Fast Scan</button>
+      </div>
+    </div>
+    <div id="progressArea" class="progress-area" hidden>
+      <div class="progress-track"><div id="progressBar" class="progress-fill indeterminate"></div></div>
+      <div class="progress-meta">
+        <span id="progressCount"></span>
+        <span id="progressPath" class="path-truncate"></span>
+      </div>
+    </div>
+  </section>
+
+  <div id="resultNotice" class="banner" hidden></div>
+
+  <section id="resultSection" class="results-section">
+    <div class="result-toolbar">
+      <div class="tabs" role="tablist" aria-label="Result views">
+        <button class="tab active" data-view="categories" role="tab" aria-selected="true">Categories <span id="categoryCount">0</span></button>
+        <button class="tab" data-view="files" role="tab" aria-selected="false">Files</button>
+        <button class="tab" data-view="usage" role="tab" aria-selected="false">Top Directories</button>
+        <button class="tab" data-view="migration" role="tab" aria-selected="false">Relocate Caches</button>
+      </div>
+      <div class="export-group">
+        <button id="exportJsonButton" class="text-button" disabled>Export JSON</button>
+        <button id="exportButton" class="text-button" disabled>Export CSV</button>
+      </div>
+    </div>
+
+    <div id="selectionControls" class="selection-controls">
+      <div class="preset-buttons">
+        <span class="control-label">Select</span>
+        <button data-preset="2" class="preset">Safe (≤ Low)</button>
+        <button data-preset="3" class="preset">Standard (≤ Moderate)</button>
+        <button data-preset="5" class="preset aggressive">Aggressive (All Eligible)</button>
+        <button id="clearSelection" class="text-button">Clear</button>
+      </div>
+      <label class="small-check"><input id="showEmpty" type="checkbox">Show empty categories</label>
+    </div>
+
+    <div id="riskFilters" class="risk-filters" aria-label="Risk filters"></div>
+
+    <div id="categoryView" class="panel result-card"><div id="categoryList"></div></div>
+
+    <div id="fileView" class="panel file-card" hidden>
+      <div class="file-toolbar">
+        <select id="fileCategory" aria-label="Filter by category"><option value="">All Categories</option></select>
+        <select id="fileSort" aria-label="Sort files">
+          <option value="size_desc">Size: Largest first</option>
+          <option value="size_asc">Size: Smallest first</option>
+          <option value="risk_desc">Risk: Highest first</option>
+          <option value="name_asc">Name: A → Z</option>
+        </select>
+        <input id="fileSearch" type="search" placeholder="Filter path or filename ( / )…" aria-label="Search files">
+        <span id="fileTotal" class="muted"></span>
+      </div>
+      <div class="table-scroll">
+        <table class="file-table">
+          <thead>
+            <tr>
+              <th class="check-col"></th>
+              <th>Item / Path</th>
+              <th>Risk</th>
+              <th class="numeric">Size</th>
+              <th>Status</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="fileRows"></tbody>
+        </table>
+      </div>
+      <div class="pagination">
+        <button id="prevPage" class="button button-outline small">Prev</button>
+        <span id="pageLabel">Page 1</span>
+        <button id="nextPage" class="button button-outline small">Next</button>
+      </div>
+    </div>
+
+    <div id="usageView" class="panel usage-card" hidden>
+      <div class="section-heading">
+        <h3>Scanned Directories by Size</h3>
+        <span class="muted">Logical sizes within scanned rules</span>
+      </div>
+      <div id="usageList"></div>
+    </div>
+
+    <div id="migrationView" class="panel migration-card" hidden>
+      <div class="section-heading">
+        <div>
+          <h3>Relocate Future Package &amp; Model Caches</h3>
+          <p class="muted">Sets user environment variables so new npm, pip, uv, and Hugging Face downloads land off C:. Existing files are not moved.</p>
+        </div>
+      </div>
+      <div class="migration-input">
+        <label for="cacheDestination">Target Root</label>
+        <input id="cacheDestination" value="D:\AI-Cache" placeholder="e.g. D:\AI-Cache">
+        <button id="copyCacheScript" class="button button-primary">Copy PowerShell</button>
+      </div>
+      <pre id="cacheScript" class="code-block"></pre>
+      <div class="migration-notes">
+        <div class="note-row"><strong>Codex / Claude Code</strong><span>Set <code>CODEX_HOME</code> or <code>CLAUDE_CONFIG_DIR</code> after closing the CLI and copying existing data.</span><span class="path-text" id="migrationPaths"></span></div>
+        <div class="note-row"><strong>Worktrees &amp; Dependencies</strong><span>Archive Codex worktrees in-app when keeping uncommitted edits; direct deletion does not create a snapshot.</span></div>
+        <div class="note-row"><strong>OS-Managed Files</strong><span>Windows.old, WinSxS, pagefiles, and credentials are protected and handled via Windows Disk Cleanup.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cleanupReport" class="panel cleanup-report" hidden></section>
+
+  <footer class="page-footer">
+    <span>Logical sizes are estimates; actual freed bytes are measured post-cleanup.</span>
+    <button id="riskGuideButton" class="text-button">Risk Reference</button>
+  </footer>
+</main>
+
+<div class="bottom-bar">
+  <div class="selection-summary">
+    <span class="selected-indicator"></span>
+    <div>
+      <strong><span id="selectedCount">0</span> selected <span id="selectedRisk"></span></strong>
+      <small id="selectedHint">Protected items cannot be selected</small>
+    </div>
+    <div class="selected-size" id="selectedSize">0 B</div>
+  </div>
+  <div class="cleanup-actions">
+    <select id="cleanupMethod" aria-label="Cleanup method">
+      <option value="delete">Permanent Delete</option>
+      <option value="recycle">Move to Recycle Bin</option>
+    </select>
+    <button id="previewButton" class="button button-danger" disabled>Preview Cleanup</button>
+  </div>
+</div>
+
+<dialog id="settingsDialog" class="modal settings-modal">
+  <div class="modal-header">
+    <h2>Scan Settings</h2>
+    <button class="close-button" data-close="settingsDialog" aria-label="Close">×</button>
+  </div>
+  <div class="settings-grid">
+    <label>Cache retention (days)<input id="cacheDays" type="number" min="0" max="3650" value="7"><small>0 includes recently modified caches</small></label>
+    <label>History / backup retention (days)<input id="historyDays" type="number" min="0" max="3650" value="30"><small>Retains recent chats and worktrees</small></label>
+    <label>Large file threshold (MB)<input id="largeMb" type="number" min="1" max="1048576" value="256"></label>
+    <label>Max scanned files<input id="maxFiles" type="number" min="100" max="5000000" value="500000"><small>Partial results remain usable at limit</small></label>
+  </div>
+  <label class="settings-checkbox">
+    <input id="includeSystem" type="checkbox">
+    <span>Analyze system directories during deep scan<small>Read-only analysis; core OS paths stay protected.</small></span>
+  </label>
+  <label class="custom-label">Additional C: directories (one per line, Critical risk)
+    <textarea id="customPaths" rows="2" placeholder="e.g. C:\Users\Name\.codex\custom-dir"></textarea>
+  </label>
+  <div class="modal-footer"><button class="button button-primary" data-close="settingsDialog">Done</button></div>
+</dialog>
+
+<dialog id="confirmDialog" class="modal confirm-modal">
+  <div class="modal-header">
+    <h2 id="confirmTitle">Confirm Cleanup</h2>
+    <button class="close-button" data-close="confirmDialog" aria-label="Close">×</button>
+  </div>
+  <div id="confirmBody"></div>
+  <label id="highRiskAckLabel" class="ack-checkbox" hidden>
+    <input id="highRiskAck" type="checkbox">
+    <span>I understand selected high-risk items may contain chats, backups, source code, or uncommitted edits.</span>
+  </label>
+  <div class="modal-footer">
+    <button class="button button-outline" data-close="confirmDialog">Cancel</button>
+    <button id="confirmCleanup" class="button button-danger">Delete Selected</button>
+  </div>
+</dialog>
+
+<dialog id="detailDialog" class="modal detail-modal">
+  <div class="modal-header">
+    <h2>Item Details</h2>
+    <button class="close-button" data-close="detailDialog" aria-label="Close">×</button>
+  </div>
+  <div id="detailBody"></div>
+  <div class="modal-footer"><button class="button button-outline" data-close="detailDialog">Close</button></div>
+</dialog>
+
+<dialog id="riskDialog" class="modal risk-modal">
+  <div class="modal-header">
+    <h2>7-Tier Risk Reference</h2>
+    <button class="close-button" data-close="riskDialog" aria-label="Close">×</button>
+  </div>
+  <div id="riskGuide"></div>
+  <div class="modal-footer"><button class="button button-primary" data-close="riskDialog">Close</button></div>
+</dialog>
+
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

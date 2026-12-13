@@ -1,0 +1,95 @@
+{
+  "version": "v8",
+  "name": "operating_context_and_fractured_geology",
+  "seed": 20260918,
+  "v6_recipe": {
+    "version": "v6",
+    "name": "t1_foundation_geology_smape_0.4_balance1",
+    "seed": 20260918,
+    "members": [
+      {
+        "name": "v2",
+        "weight": 0.21,
+        "config": {},
+        "data_mode": "standard"
+      },
+      {
+        "name": "dense008",
+        "weight": 0.21,
+        "config": {
+          "augment_weight": 0.08
+        },
+        "data_mode": "dense"
+      },
+      {
+        "name": "refined_core",
+        "weight": 0.18,
+        "config": {
+          "features": "physics_core"
+        },
+        "data_mode": "refined"
+      },
+      {
+        "name": "foundation_geology_smape",
+        "weight": 0.4,
+        "config": {
+          "family": "foundation",
+          "relative": true,
+          "estimators": 4,
+          "memory": false,
+          "geology": true,
+          "output": "smape"
+        },
+        "data_mode": "dense"
+      }
+    ],
+    "postprocess": {
+      "balance_strength": 0.35,
+      "noise": 0.3
+    },
+    "development": {
+      "primary": 81.56313400543966,
+      "all_events": 82.41137756174999,
+      "objective": 81.73278271670173
+    },
+    "selection_note": "Fixed 70-well grouped development OOF; coarse joint recipes. Prefer fewer components within 0.03 points. Reserved 18 wells evaluated after freezing; they were used in earlier rounds."
+  },
+  "blend_before_physics": true,
+  "v6_weight": 1.0,
+  "replace_components": true,
+  "members": [
+    {
+      "name": "joint_tree",
+      "weight": 0.21,
+      "replace": "dense008",
+      "config": {
+        "family": "cat",
+        "augment_weight": 0.08
+      },
+      "data_mode": "context"
+    }
+  ],
+  "relative_cap": 0.2,
+  "development": {
+    "primary": 81.59716894206457,
+    "all_events": 82.48629203350818,
+    "objective": 81.7749935603533
+  },
+  "selection_evidence": {
+    "wins": 38,
+    "losses": 32,
+    "worst": -1.3016691753802831,
+    "median": 0.029575204723485626,
+    "without_best2": -0.01465396061654712,
+    "positive_folds": 4,
+    "fold_deltas": [
+      0.08547086543458501,
+      0.035829777259286696,
+      -0.28621737805371694,
+      0.22767793348482002,
+      0.10741348499958445
+    ]
+  },
+  "selection_note": "Experimental candidate: aggregate metrics, at least 35 primary-window wins and 3 positive folds pass, but removing the two best improvements eliminates the gain. Not established as superior to V6. Relative change capped at 20% on prediction+0.15. Confirmation is on historically used wells.",
+  "candidate_only": true
+}

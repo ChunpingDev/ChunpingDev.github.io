@@ -1,0 +1,24 @@
+{
+  "dataset": {
+    "samples": 360,
+    "train": 270,
+    "test": 90
+  },
+  "stages": {
+    "baseline_raw": {
+      "rmse": 10.412,
+      "mae": 9.378,
+      "r2": -1.8428
+    },
+    "physics_graph_features": {
+      "rmse": 1.7758,
+      "mae": 1.4658,
+      "r2": 0.9173
+    },
+    "calibrated_ensemble": {
+      "rmse": 1.7581,
+      "mae": 1.423,
+      "r2": 0.9189
+    }
+  }
+}

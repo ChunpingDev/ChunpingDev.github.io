@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purrgrid Bay · Phase 17 review</title>
+<style>
+@font-face{font-family:Lilita;src:url(../../art/fonts/LilitaOne-Regular.ttf)}
+@font-face{font-family:Barlow;src:url(../../art/fonts/BarlowCondensed-SemiBold.ttf)}
+*{box-sizing:border-box}
+body{margin:0;background:#123341;color:#fff3d5;font:18px/1.28 Barlow,sans-serif}
+main{max-width:1340px;margin:auto;padding:18px clamp(14px,4vw,48px)}
+header,.controls,footer,section{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #52c5ae;padding-bottom:12px}
+h1{font:34px Lilita;margin:0}
+h1 span,a{color:#ffc34c} .controls,footer{margin:15px 0}
+label{display:flex;align-items:center;gap:10px}
+select,button{font:inherit;border:0;color:#123341;background:#fff3d5;padding:7px 11px;border-radius:4px}
+:focus-visible{outline:3px solid #ffc34c;outline-offset:4px}
+figure{position:relative;margin:auto;touch-action:pan-y;overflow:hidden;cursor:ew-resize}
+img{width:100%;height:100%;display:block}
+#new{position:absolute;inset:0;clip-path:inset(0 0 0 var(--split))}
+#rule{position:absolute;top:0;bottom:0;width:3px;background:#ffc34c;left:var(--split);box-shadow:0 0 2px #123341}
+#rule:after{content:"";width:13px;height:23px;border-radius:4px;position:absolute;left:-5px;top:48%;background:#ffc34c;border:1px solid #123341}
+input{min-width:40%;flex:1;accent-color:#ffc34c}
+section{margin-top:10px;background:#fff3d5;color:#123341;padding:14px 18px;border-radius:3px 14px 3px 3px}
+table{font-size:16px;text-align:center;border-collapse:collapse}
+th,td{padding:2px clamp(3px,.9vw,12px);font-weight:400}
+tr:first-child{border-bottom:1px dashed #913d2d}td{font:18px Lilita}
+p{max-width:480px;margin:0}small{font-size:15px}
+@media(max-width:600px){section{padding:10px}table{font-size:13px}}
+</style><main><header><h1>Purrgrid <span>Bay</span></h1><span>Phase 17 / 39 views / 75 pairs</span><a href="../../ops/phase17-report.md">Report</a></header>
+<div class="controls"><label>Screen <select id="names"></select></label><label>Viewport <select id="sizes"></select></label><button id="next">Next screen</button></div>
+<figure><img id="old" alt="Original"><img id="new" alt="Phase 17"><div id="rule"></div></figure>
+<footer><a id="original">Before</a><input id="split" type="range" min="0" max="100" value="50" aria-label="Comparison split"><a id="final">After</a></footer>
+<section><table><thead><tr><th></th><th>Clarity</th><th>Hierarchy</th><th>Style</th><th>Charm</th><th>Reading</th></tr></thead><tbody></tbody></table>
+<p></p></section><small>Author scores at 800 × 450. Drag the divider or use the arrow keys on the slider. Open either image at full size via the links.</small></main>
+<script>
+const rows=[{"title":"Board","name":"board","before":"43333","after":"45554","note":"Stronger core, narrower hand, clearer arrow order. Increased the phone mascot after the first pass.","sizes":["800x450","360x640","390x844","821x462","907x510","1280x720","1920x1080"]},{"title":"Preview lesson","name":"lesson2","before":"43333","after":"44544","note":"The hint names what the hold predicts.","sizes":["800x450"]},{"title":"Square lesson","name":"lesson3","before":"33333","after":"44544","note":"The short refund line leaves room for the square.","sizes":["800x450"]},{"title":"Win","name":"win","before":"33323","after":"45554","note":"Mica returns to the receipt. Coin and pier figures stay together on narrow screens.","sizes":["800x450","360x640","390x844","821x462","907x510","1280x720","1920x1080"]},{"title":"Failure","name":"fail","before":"32323","after":"44544","note":"Distinguish missing cores from remaining moves and emphasize free rewind.","sizes":["800x450","360x640","390x844","821x462","907x510","1280x720","1920x1080"]},{"title":"No groups","name":"stuck","before":"33323","after":"44544","note":"A different heading and the red break explain the lost route.","sizes":["800x450"]},{"title":"Recovery","name":"recovery","before":"43333","after":"45544","note":"The second pass lost both button fills. Restored explicit light backgrounds and retested contrast.","sizes":["800x450"]},{"title":"Map","name":"map","before":"32333","after":"44544","note":"Three columns expose the gift. Moved the tabs away from the longer heading.","sizes":["800x450","360x640","390x844","821x462","907x510","1280x720","1920x1080"]},{"title":"Expert chart","name":"chart","before":"43333","after":"44544","note":"The mode and restrictions appear above the selectable numbers.","sizes":["800x450"]},{"title":"Daily chart","name":"daily-puzzle","before":"33333","after":"44444","note":"The day and streak precede the daily board. Space remains under the single daily action.","sizes":["800x450"]},{"title":"Shop","name":"shop","before":"32323","after":"44544","note":"Added swatches after the first pass. Categories below the fold scroll.","sizes":["800x450","360x640","390x844","821x462","907x510","1280x720","1920x1080"]},{"title":"Insufficient coins","name":"shortfall","before":"32323","after":"44444","note":"The message names a way to earn the difference.","sizes":["800x450"]},{"title":"Daily reward","name":"daily","before":"33333","after":"44544","note":"Kept ticket and amount on one line, with a separate claim action.","sizes":["800x450","360x640","390x844","821x462","907x510","1280x720","1920x1080"]},{"title":"Claimed","name":"claimed","before":"33333","after":"44544","note":"A tick replaces the amount. The extra gift has a separate confirmation.","sizes":["800x450"]},{"title":"Cat album","name":"album","before":"33333","after":"44554","note":"Replaced all-capital cards with 15 illustrated entries and varied eyes and coats.","sizes":["800x450"]},{"title":"Settings","name":"settings","before":"33323","after":"45445","note":"Two columns keep the sliders, toggles, language and save state on screen.","sizes":["800x450"]},{"title":"Reset","name":"confirm","before":"32323","after":"55444","note":"Explicit consequences and a prominent cancel action.","sizes":["800x450"]},{"title":"Help","name":"help","before":"33323","after":"45444","note":"Removed inapplicable guide and Expert lines.","sizes":["800x450"]},{"title":"Credits","name":"credits","before":"43323","after":"44444","note":"Aligned short attributions with the title.","sizes":["800x450"]},{"title":"Logbook","name":"stats","before":"32323","after":"45444","note":"One value per ruled line, no empty Expert heading.","sizes":["800x450"]},{"title":"Restoration","name":"restoration","before":"33333","after":"45554","note":"Lighthouse and new cat sit above the next-board action.","sizes":["800x450"]},{"title":"Expert","name":"storm","before":"43333","after":"44544","note":"Locked assists and the short rule are visible together.","sizes":["800x450"]},{"title":"Endless","name":"sea","before":"43333","after":"44544","note":"Current and best deliveries share the note line.","sizes":["800x450"]},{"title":"Endless win","name":"sea-win","before":"33323","after":"44544","note":"The next board leads and the daily reward stays separate.","sizes":["800x450"]},{"title":"Daily board","name":"daily-board","before":"43333","after":"44544","note":"Tide and remaining moves stay in the same positions.","sizes":["800x450"]},{"title":"Daily win","name":"daily-win","before":"33323","after":"44544","note":"Separate the personal best from the target and keep copy secondary.","sizes":["800x450"]},{"title":"Docks","name":"colored-docks","before":"33333","after":"45544","note":"Diamond and bolt have matching drawn dock signs.","sizes":["800x450"]},{"title":"Partial delivery","name":"delivery","before":"33333","after":"44544","note":"Recording exposed a raw SVG string. Show the updated delivery fraction.","sizes":["800x450"]},{"title":"Buoy","name":"buoy","before":"33333","after":"44544","note":"The reversal marker has its own ink and rim.","sizes":["800x450"]},{"title":"Shape marks","name":"marks","before":"33333","after":"45544","note":"The final pass distinguishes a circle, square, diamond and triangle.","sizes":["800x450"]},{"title":"Hint","name":"hint","before":"33333","after":"44544","note":"A targeted instruction accompanies the proved group.","sizes":["800x450"]},{"title":"Hint purchase","name":"hint-choice","before":"33323","after":"45444","note":"Compare price and balance before accepting.","sizes":["800x450"]},{"title":"Continue","name":"continue-choice","before":"33323","after":"45444","note":"Three extra moves and the cost are separate.","sizes":["800x450"]},{"title":"Skip","name":"skip-choice","before":"33323","after":"45444","note":"The choice names the board and 150-coin price.","sizes":["800x450"]},{"title":"Double","name":"choice","before":"32323","after":"45444","note":"Show gross payout and fee on distinct lines.","sizes":["800x450"]},{"title":"Extra gift","name":"gift-choice","before":"32323","after":"45444","note":"Separate the second helping from the free daily pickup.","sizes":["800x450"]},{"title":"Storage warning","name":"temporary","before":"33323","after":"44444","note":"Tell the player to keep the tab open.","sizes":["800x450"]},{"title":"Video choice","name":"video-choice","before":"33323","after":"45444","note":"The mock Full build offers an equally sized refusal beside the video, with the coin price below.","sizes":["800x450"]},{"title":"Video failure","name":"video-error","before":"33323","after":"45444","note":"The failed option disappears. The balance stays intact and the player can decline.","sizes":["800x450"]}],q=s=>document.querySelector(s), names=q('#names'),sizes=q('#sizes'), split=q('#split'),fig=q('figure');
+rows.forEach((r,i)=>names.add(new Option(r.title,i)));
+function show(){
+ const row=rows[names.value], file=sizes.value+'/'+row.name+'.png', [w,h]=sizes.value.split('x').map(Number);
+ q('#old').src=q('#original').href='before/'+file;
+ q('#new').src=q('#final').href='after/'+file;
+ fig.style.aspectRatio=w+'/'+h;
+ fig.style.width='min(100%,'+w+'px,'+(59*w/h)+'vh)';
+ q('tbody').innerHTML=['before','after'].map(v=>'<tr><th>'+v+'</th>'+[...row[v]].map(n=>'<td>'+n+'</td>').join('')+'</tr>').join('');
+ q('p').textContent=row.note;
+}
+function choose(){
+ const prev=sizes.value;
+ sizes.replaceChildren();
+ rows[names.value].sizes.forEach(s=>sizes.add(new Option(s.replace('x',' × '),s)));
+ if(rows[names.value].sizes.includes(prev))sizes.value=prev;
+ show();
+}
+names.onchange=choose;sizes.onchange=show;
+q('#next').onclick=()=>{names.selectedIndex=(names.selectedIndex+1)%rows.length;choose()};
+split.oninput=()=>fig.style.setProperty('--split',split.value+'%');
+const move=e=>{
+ const r=fig.getBoundingClientRect();
+ split.value=100*(e.clientX-r.left)/r.width;split.oninput();
+};
+fig.onpointerdown=e=>{e.preventDefault();fig.setPointerCapture(e.pointerId);move(e)};
+fig.onpointermove=e=>{if(fig.hasPointerCapture(e.pointerId))move(e)};
+choose();split.oninput();
+</script></html>

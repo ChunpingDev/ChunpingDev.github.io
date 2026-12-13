@@ -1,0 +1,44 @@
+id,category,check,target,status,evidence
+QA-01,Physics,1/120s swept collision zero tunneling at 1250 u/s,test/physics.test.mjs,PASS,maxStepDist 10.42u < 13u (28/28 suite)
+QA-02,Physics,One-Way Launch Grace on 12 deg low bank shots,test/physics.test.mjs,PASS,orbs ascend cleanly for 0.35s
+QA-03,Flipper,447ms Magnetic Catch + Central Pop-Up Kicker + Gold Crit,test/physics.test.mjs,PASS,vy <= 620 u/s and center drains saved
+QA-04,Combat,64/48 Overcharge Cap merges excess orbs,test/combat-heist.test.mjs,PASS,overcharge doubles on cap overflow
+QA-05,Grid,Retaliation & Auto-Hop prevents enemy/contraption overlap,test/combat-heist.test.mjs,PASS,25% retaliation + hop in Rows 4-7
+QA-06,Draft,All 10 Core Fusions real combat effects + Volley Preservation + Dedup,test/combat-heist.test.mjs,PASS,all 10 fusions & 500-draw dedup verified
+QA-07,Draft,10000-run Monte Carlo >= 95% Fusion access by Wave 4,test/combat-heist.test.mjs,PASS,verified >= 95%
+QA-08,Save,pbh.v1 monotonic cloud-vs-local merge + JSON recovery,test/save-sdk.test.mjs,PASS,max upgrades + set union codex
+QA-09,SDK,CrazyGames SDK v3 muteAudio + adError + banner cleanup + R3/R5,test/save-sdk.test.mjs,PASS,audio restores on adError
+QA-10,Bundle,Single index.html < 1.5 MB + full OFL 1.1 + zero ad markers in Basic,tools/preflight.cjs,PASS,399.4 KB basic / 399.5 KB cg-basic / 407.4 KB cg-full
+QA-11,Layout,5 viewports + Pause->Workshop->Resume + Boss map sync + >=4.5:1 contrast,tools/verify-browser.cjs,PASS,800x450..360x640 0 errors/overlaps
+QA-12,Perf,4x CPU throttle >= 58 fps + p95 <= 18ms (600 frames x5) + 100-wave soak,tools/perf-soak.cjs,PASS,800x450 59.8-59.9 fps & 1280x720 59.3-59.9 fps (p95 <= 17.20ms)
+QA-13,CTR,Distinct Covers A & B (1920x1080/800x1200/800x800) + 160px proof,tools/covers.cjs,PASS,art/proof-160.png verified PASS
+QA-14,CTR,Silent 15s 1080p preview videos (16:9 & 2:3 mobile portrait) <= 50 MB,tools/preview.cjs,PASS,preview-wide.mp4 20.82 MB & preview-tall.mp4 19.64 MB
+QA-15,Manual,Live CrazyGames Developer Portal QA & physical iOS/Android touch & test-ad mode,ops/manual-release-checklist.md,OPEN,checklist written; requires portal upload & real devices
+QA-16,Boss,Boss breach telegraph countdown tracks remaining turns accurately across all Vaults,test/combat-heist.test.mjs,PASS,getBossTurnsToBreach decrements to breach in Vaults 1-3
+QA-17,Audio,Procedural WebAudio SFX & pentatonic bounce scale without clipping or console errors,tools/verify-browser.cjs,PASS,0 console/page errors across 5 viewports & gameplay flow
+P0-1,Physics,Vault 2 wall_mirrors & Vault 3 lava_chutes active in sim & preview,test/physics.test.mjs,PASS,lava_chutes ignites & wall_mirrors matches aim preview within 2 deg
+P0-2,Economy,Contraption blueprint purchase stores con: key & enters Wave-1 Slot 2,test/save-sdk.test.mjs,PASS,con: key stored & legacy contraption: migrated
+P0-3,StateMachine,Overlay state-machine guards prevent 0-enemy AIMING leaks,tools/verify-browser.cjs,PASS,DRAFT/DILEMMA/WORKSHOP/PAUSED transition matrix passed
+P0-4,Balance,Zero-upgrade & multi-run economy progression targets across 3 bots,tools/balance-sim.cjs,PASS,ALL P0-4 BALANCE & ECONOMY TARGETS PASSED
+P0-5,Boss,Unkillable boss in every Vault marches and breaches within bounded turns,test/combat-heist.test.mjs,PASS,boss breach verified across all Vaults
+P1-1,Meta,Vault 3 clear persists clearedVaults monotonically & unlocks welder_pip,test/save-sdk.test.mjs,PASS,clearedVaults set-union & welder_pip unlock verified
+P1-2,Mutators,Daily mutators giants_vault knockback & prism_madness boss HP,test/combat-heist.test.mjs,PASS,mutator combat & HP rules verified
+P1-3,Grid,Knockback & piggy move stay grid-synced and refuse occupied cells,test/combat-heist.test.mjs,PASS,anvil/glacier/singularity knockback & piggy hop verified
+P1-4,Draft,Greedy Draft queues multiple new contraptions without overwriting,test/combat-heist.test.mjs,PASS,pendingContraptions queue verified
+P1-5,UI,Fusion tracker hides unreachable recipes for fresh/unlocked pools,test/combat-heist.test.mjs,PASS,Turbo Comet hidden when locked; verified in browser
+P1-6,Input,Touch pointercancel cancels aiming without firing & cancels contraption drag,test/save-sdk.test.mjs,PASS,pointercancel clears aim & drag cleanly
+P1-7,SDK,Rewarded-ad unavailable toast triggered once via hook,test/save-sdk.test.mjs,PASS,onAdUnavailable fires once per unavailable call
+P1-8,Layout,390x844 portrait gaps within threshold without large empty voids,tools/verify-browser.cjs,PASS,topGap <= 24px & bottomGap <= 28px verified
+P1-9,CTR,Cover art redrawn to release quality (raccoon-readable Pip, vault mid-explosion, legible at 160 px),art/proof-160.png,PASS,art/proof-160.png and 6 cover files in art/ verified
+P1-10,Docs,README status line updated from stale 'Zero game code written yet',README.md,PASS,README.md status line reflects Pass-4 shippable build
+R2-1,Perf,Cache boss gradients + throttle porthole + swap-pop VFX + 600-frame soak,tools/perf-soak.cjs,PASS,all perf gates passed (>=58 fps & <=18ms p95)
+R2-2,Docs,Update verification-report.md & qa.csv & README.md to Pass-4,ops/verification-report.md,PASS,fresh hashes, test counts, perf runs, balance tables recorded
+R2-3,CTR,Re-record preview-wide.mp4 & preview-tall.mp4 with real shipped damage,tools/preview.cjs,PASS,superseded by R3-2 deterministic real-system capture
+R2-4,SDK,Dedicated state.adActive blocks P/Space/Enter/pointer & preserves mode,test/save-sdk.test.mjs,PASS,DRAFT/DILEMMA/WORKSHOP preserved on adFinished & adError
+R2-5a,UI,Desktop empty Fusion Tracker shows empty-state line matching mobile deck,src/main.js,PASS,Draft orbs to unlock · Codex 0/10 rendered in #hud-fusions
+R2-5b,UI,Truthful Depth-aware Abandon confirm copy (Depth 1 vs Depth 2+),tools/verify-browser.cjs,PASS,Depth-1 banking & Depth-2+ Overdrive loss copy verified
+R2-5c,UI,Portrait status deck tightened & populated with Vault/Depth/Flips/Contraption levels,ops/screenshots/play-390x844.png,PASS,390x844 screenshot verified with no large empty void
+R3-1,Perf,Offscreen bg/header/badge cache + VFX text sprite cache + canvas compositor layer + >25ms metric,tools/perf-soak.cjs,PASS,5 consecutive runs passed; 1280x720 59.3-59.9 fps & p95 <= 17.20ms
+R3-2,CTR,Deterministic real-system preview storyboard + arena-centered wide framing + dead-air/boss gates,tools/preview.cjs,PASS,maxEmptyStreak 0.27s; boss destroyed 13.20s; 16 keyframes inspected
+R3-3,Docs,Fix mislabelled P1-9/P1-10, add QA-16/QA-17, split R2-5a/b/c, add R3-1..R3-4,ops/qa.csv,PASS,QA-16 automated test & all rows audited
+R3-4,Docs,Non-engineer manual release checklist for Portal QA, devices, and test-ad mode,ops/manual-release-checklist.md,OPEN,checklist created; awaiting human execution

@@ -1,0 +1,18 @@
+{
+  "name": "pinball-heist",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pinball Heist - Clockwork Vault Pinball Roguelite",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "node tools/build.cjs",
+    "preflight": "node tools/preflight.cjs",
+    "verify": "node tools/verify-browser.cjs",
+    "perf": "node tools/perf-soak.cjs",
+    "balance": "node tools/balance-sim.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.52.0"
+  }
+}

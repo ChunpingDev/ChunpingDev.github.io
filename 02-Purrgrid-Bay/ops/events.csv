@@ -1,0 +1,10 @@
+Event,Trigger,Value,Counting rule
+level_start,Begin or retry,Blank,Once for each new board
+move,Legal group committed,Zero-based tapped index,One per successful input
+doom,Lost route proven,First irreversible move,Only after identifying a verified predecessor
+hint,Move revealed,Representative cell,Only when a proven step is revealed
+rewind,History restored,Blank,Move column contains the target
+undo,Return one step,Blank,Move column contains the target
+fail_reason,Terminal board,flat or stuck,One per failed transition
+win,Last core docked,Delivery count on final move,One per winning transition
+stars,Win scored,Rated stars or zero for unrated modes,One per win

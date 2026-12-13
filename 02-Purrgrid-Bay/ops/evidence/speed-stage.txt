@@ -1,0 +1,29 @@
+$ node tools/playfps17.cjs
+S01 8 moves 351 frames 7332 ms 47.9 fps p95 49.8 ms
+S02 8 moves 387 frames 7249 ms 53.4 fps p95 33.3 ms
+S03 8 moves 385 frames 7232 ms 53.2 fps p95 33.3 ms
+800x450 Chrome 158.0.8127.108 4x CPU, 900 ms tap cadence 51.48 fps BELOW TARGET
+exit 1
+$ node tools/feel17.cjs
+V51 800x450 Chrome 4x {
+  reduce: false,
+  audio: 'running',
+  animations: [ 'WAAPI', 'pop', 'drift', 'scatter', 'impact' ],
+  firstHUDUpdateMs: [ 18, 24, 21, 20, 9, 13 ],
+  inputMs: [ 299, 369, 291, 370, 290, 340 ],
+  frames: 300,
+  fps: 45.9
+}
+V51 800x450 Chrome 4x {
+  reduce: true,
+  audio: 'running',
+  animations: [],
+  firstHUDUpdateMs: [ 23, 272, 15, 84, 11, 65 ],
+  inputMs: [ 23, 271, 15, 84, 11, 65 ],
+  frames: 334,
+  fps: 51.9
+}
+exit 1
+$ node tools/frames.cjs
+Chrome 4x frame sample 261 fps 47.3 p95 ms 50 max ms 183.20000000000073 gaps > 20ms 20
+exit 0

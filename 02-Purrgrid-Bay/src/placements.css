@@ -1,0 +1,41 @@
+#panel.withPlacement {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: min(100vw, 790px);
+  max-width: 100vw;
+  max-height: 100dvh;
+  padding: 0;
+  border: 0;
+}
+#panel.withPlacement .screenBody {
+  overflow: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 0 12px 6px;
+}
+#panel.withPlacement:not([data-screen='map']) .screenBody {
+  width: min(100%, 445px);
+  margin: auto;
+}
+#bayPlacement {
+  flex: none;
+  margin: 18px auto;
+  align-self: center;
+  overflow: hidden;
+}
+
+#hintClock {
+  font: 14px var(--cond);
+  letter-spacing: 0;
+}
+#hint:has(#hintClock) svg {
+  display: none;
+}
+@media (max-width: 420px) {
+  #hint:has(#hintClock) {
+    flex-direction: column;
+    gap: 0;
+    font-size: 14px;
+  }
+}

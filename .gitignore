@@ -1,0 +1,10 @@
+node_modules/
+.runtime/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+avatar.jpg
+avatar-cat.jpg
+UPWORK-GUIDE.md

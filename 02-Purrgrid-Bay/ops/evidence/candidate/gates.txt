@@ -1,0 +1,239 @@
+Node v24.22.3
+
+$ node tools/check.cjs
+{
+  V: {
+    runs: 120,
+    steps: 393,
+    oneStart: 0,
+    unique: 33,
+    greedy: 42,
+    totalStarts: 597,
+    good: 577,
+    max: 8,
+    min: 2
+  },
+  S: {
+    runs: 12,
+    steps: 109,
+    oneStart: 12,
+    unique: 8,
+    greedy: 0,
+    totalStarts: 51,
+    good: 12,
+    max: 11,
+    min: 8
+  },
+  N: {
+    runs: 371,
+    steps: 1783,
+    oneStart: 26,
+    unique: 68,
+    greedy: 32,
+    totalStarts: 1799,
+    good: 1468,
+    max: 8,
+    min: 3
+  }
+}
+exit 0
+
+$ node --test
+Cadence trace 2285 8b67a74259ea7cfef8138c28369d1e84d1b72df1aead1dba0af1d7ec0f90c458
+✔ 60, 144 and 165 Hz synthetic refresh timelines replay the same states (121.2139ms)
+✔ Nine matching dictionaries, localized missions and places, short coaching (61.1994ms)
+✔ UTC claim, no duplicate after reload, token days and extra once (4.516ms)
+✔ Missions rotate on UTC day, award automatically once and persist (2.4653ms)
+✔ Purchases preserve achievement stars and ownership (1.0615ms)
+✔ One free hint per early board and no negative balance (0.8571ms)
+✔ Payouts count each endless delivery once even after rewind (0.7862ms)
+✔ Rapid duplicate taps cannot commit twice and a second gesture is buffered only once (2.3615ms)
+✔ Group size feedback thresholds (0.3745ms)
+✔ R09 barnacle holds until edge contact and breaks before drift (5.0674ms)
+✔ R10 simultaneous twin dock arrivals count separately (4.2452ms)
+✔ R11 wrong colors stay on board even at the bottom (0.5317ms)
+✔ R12 buoy moves with its token then reverses future tides once (0.7049ms)
+✔ R13 seeded runs and exhausted retries always deliver a verified board (1819.8847ms)
+✔ building offline first preserves all nine full-build reward labels (249.4567ms)
+✔ No SDK or ad code in basic, only SDK v3 in ads-off, full includes both (286.9948ms)
+✔ Only post V03 breaks qualify, with no district or time gate (4.283ms)
+✔ Rewarded continue offered or viewed excludes a midgame at that break (0.8775ms)
+✔ Adblock and unavailable SDK keep requests disabled (0.9058ms)
+✔ No fill, cooldown, timeout and late duplicates never pay or double unlock (35.9753ms)
+✔ No ad while playing, mute only on adStarted, deduplicate lifecycle (2.4879ms)
+✔ Cloud saves debounce and preserve synchronous local fallback (1.0361ms)
+✔ stars depend only on moves (5.0531ms)
+✔ R14 only a proven refill can be offered once (29.6712ms)
+✔ R15 skip charges once and grants no medal (1.2441ms)
+✔ R16 a nudge must start a proven path (3.168ms)
+Worst cold solve N07 639.43 ms
+✔ R01 adjacency and hollow square (2.4156ms)
+✔ R02 overlapping loops give one capped refund (1.0225ms)
+✔ R03 original V03 D2 loses and undo restores (5.0891ms)
+✔ R04 last charge delivery wins (0.7468ms)
+✔ R05 sequential deliveries (0.89ms)
+✔ R06 S01 Storm restrictions and three cores (2.2223ms)
+✔ R07 reefs and last two deliveries (1.3805ms)
+✔ R08 UTC retry captures day (4.7061ms)
+✔ All route prefixes remain winnable (5763.343ms)
+✔ A capped search never poisons a later answer (16.8347ms)
+✔ 53 UTC weeks are unique and Saturday plus Sunday take the top two bands (3.1142ms)
+✔ migrate v2 without touching the original (5.4302ms)
+✔ Storage errors preserve progress in memory (1.4188ms)
+✔ UTC streak and first clear reward are idempotent (1.962ms)
+✔ v4 converts only unspent v3 stars once and preserves ownership, settings and streak (1.8475ms)
+ℹ tests 41
+ℹ suites 0
+ℹ pass 41
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7261.7789
+exit 0
+
+$ node tools/funnel.cjs
+503 levels x 5000 playouts; 0 violations
+exit 0
+
+$ node tools/reproof.cjs
+exit 0
+data/levels.json byte-identical: true
+data/proofs.json byte-identical: true
+
+$ node tools/fonts.cjs
+en OK OK
+es OK OK
+pt OK OK
+fr OK OK
+de OK OK
+tr şİğŞ OK
+ru ПриключенЭсптЗадяБзоцКгьНйвСДОмГжХыЦЮВМуфбшщЯАхУРЛёИФЖШЕТ ПриключенЭсптЗадяБзоцКгьНйвСДОмГжХыЦЮВМуфбшщЯАхУРЛёИФЖШЕТ
+it OK OK
+pl ńćźśęążŚ OK
+exit 0
+
+$ node tools/build.cjs --target=crazygames --ads=off
+crazygames-basic 445663 bytes
+exit 0
+
+$ node tools/preflight.cjs dist/crazygames-basic --target=crazygames-basic
+crazygames-basic 445663 bytes 652bacc5ec233a299d0ee043bd7c75e1a2c184b48cb38fc76cb2e2ed466b9bda
+exit 0
+
+$ node tools/build.cjs --target=crazygames --ads=on
+crazygames-full 453264 bytes
+exit 0
+
+$ node tools/preflight.cjs dist/crazygames-full --target=crazygames-full
+crazygames-full 453264 bytes 9b4c8f2b4e0710ca7e951c6b3680192161ad73d69a384f90fb53b1b6e767f0af
+exit 0
+
+$ node tools/build.cjs --debug
+debug 447388 bytes
+exit 0
+
+$ node tools/build.cjs
+basic 445330 bytes
+exit 0
+
+$ node tools/preflight.cjs dist/basic
+basic 445330 bytes 19362321bbc0049e4497b310a6114e3b0bd5e04a2fab51ef4f3132ecdaea6ac3
+exit 0
+
+$ node tools/browser.cjs
+msedge English in zh-CN, 503 runs, moves 2285 mouse/touch/keyboard, settings, assists, retry, save, animation PASS
+chrome English in zh-CN, 503 runs, moves 2285 mouse/touch/keyboard, settings, assists, retry, save, animation PASS
+exit 0
+
+$ node tools/flows.cjs
+Debug CSV, failure rewind, Expert, v3, shop, Endless, reset, harbor, cats, share and daily reward passed
+exit 0
+
+$ node tools/screens.cjs
+21 layouts and 12 screenshots passed
+exit 0
+
+$ node tools/layouts.cjs
+HUD screens 14 per locale. Longest fr []
+exit 0
+
+$ node tools/locales.cjs
+exit 0
+
+$ node tools/edgecases.cjs
+AssertionError [ERR_ASSERTION]: The input did not match the regular expression /temporary/. Input:
+
+'Settings\n' +
+  'MUSIC\n' +
+  'SOUND EFFECTS\n' +
+  'REDUCE MOTION\n' +
+  'VIBRATION\n' +
+  'EXTRA TILE MARKS\n' +
+  'TELL ME WHEN THE ROUTE IS LOST\n' +
+  'LANGUAGE\n' +
+  'English\n' +
+  'Español\n' +
+  'Português\n' +
+  'Français\n' +
+  'Deutsch\n' +
+  'Türkçe\n' +
+  'Русский\n' +
+  'Italiano\n' +
+  'Polski\n' +
+  '\n' +
+  'Can’t save here. Keep this tab open.\n' +
+  '\n' +
+  'Credits\n' +
+  'Erase progress\n' +
+  'Done'
+
+    at F:\桌面\个人文档\搞钱搞钱\games\Purrgrid-Bay\tools\edgecases.cjs:16:9 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'Settings\n' +
+    'MUSIC\n' +
+    'SOUND EFFECTS\n' +
+    'REDUCE MOTION\n' +
+    'VIBRATION\n' +
+    'EXTRA TILE MARKS\n' +
+    'TELL ME WHEN THE ROUTE IS LOST\n' +
+    'LANGUAGE\n' +
+    'English\n' +
+    'Español\n' +
+    '...',
+  expected: /temporary/,
+  operator: 'match',
+  diff: 'simple'
+}
+exit 1
+
+$ node tools/sdk-smoke.cjs
+Chrome simulated SDK: off, adblock, outage, no-fill, five placements, break pacing, banner cleanup passed
+exit 0
+
+$ node tools/audio.cjs
+Chrome S01 peak 0.1891629993915558
+exit 0
+
+$ node tools/release.cjs --soak
+10 cold ms 577 592 598 605 618 620 621 622 755 1465 median 619
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'Harbor map'
+- 'Map'
+
+    at F:\桌面\个人文档\搞钱搞钱\games\Purrgrid-Bay\tools\release.cjs:79:7 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'Harbor map',
+  expected: 'Map',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+exit 1
+
+$ node tools/frames.cjs
+Chrome 4x frame sample 315 fps 51.8 p95 ms 33 max ms 233.30000000000018 gaps > 20ms 16
+exit 0

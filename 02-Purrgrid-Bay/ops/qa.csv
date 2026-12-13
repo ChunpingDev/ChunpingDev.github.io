@@ -1,0 +1,118 @@
+ID,Stage,Severity,Test,Pass condition,Status
+01,Desktop,P0,Recompute proofs,503 exact proofs and 2285 moves,Passed
+02,Desktop,P0,Replay UI route in Chrome,State and charge match every trace,Passed
+03,Desktop,P0,Replay UI route in Edge,State and charge match every trace,Passed
+04,Desktop,P1,Non-English browser,English fallback for unsupported zh-CN,Passed
+05,Desktop,P1,Star thresholds,Par for three stars plus two for two stars and undo has no penalty,Passed
+06,Desktop,P0,Expert choices,No assist controls available on all 12 boards,Passed
+07,Desktop,P0,Save and reload,New profile and completed campaign reopen correctly,Passed
+08,Desktop,P1,Daily puzzle rotation,371 emulated dates all playable,Passed
+09,Desktop,P1,Reduced motion,Can still read every move,Passed
+10,Desktop,P1,Normal motion on V24,Animated completion earns three stars after rewind,Passed
+11,Audio,P1,S01 Web Audio signal,Measured Chrome peak 0.1255 with headroom,Passed
+12,Audio,P1,Headphone and speaker test,Effects audible with soft score at default,Pending
+13,Device,P0,iOS Safari rotate and resume,No double commit or lost progress,Pending
+14,Device,P0,Android Chrome long press and multi-touch,One primary input with usable safe areas,Pending
+15,Device,P1,Low memory desktop,Thirty runs without progressive slowdown,Pending
+16,Desktop,P1,Cold start 10 Mbps 100 ms RTT,Ten final Chrome trials median 595 ms maximum 1311 ms,Passed
+17,Storage,P0,Deny writes and load corrupt JSON,Session stays playable and warning visible,Passed in Chrome
+18,Storage,P0,Unknown version,Leave unsupported records untouched,Passed in Chrome
+19,Storage,P1,Cross UTC midnight,Retry keeps the old board and the chart loads the new day,Passed in Chrome
+20,Feedback,P1,Fresh and expert cohorts,Complete two five-person studies,Pending
+21,Basic,P0,Package content,Three single index.html packages each below 600000 bytes,Passed
+22,Basic,P0,Platform iframe,Play V03 and S01 from a clean profile,Pending
+23,Basic,P0,Publication rights,Title fonts art and release scope approved,Pending
+24,Basic,P1,Portal video check,Accepted clips match production frame,Pending
+25,Basic,P0,Previous candidate,Rollback can read its compatible save,Pending
+26,Full,P0,SDK interruption or ad error,No freezes or duplicate effects,Passed in mocks
+27,Desktop,P0,Phase 1 historical cold solve,3.0 baseline V22 at 81.09 ms for reference only,Passed
+28,Assist,P0,Loss detection and rewind,Current generated losing opening returns to zero and par replay earns three stars,Passed
+29,Assist,P0,Later hints and Expert,Reveal after a move and lock all Expert assists,Passed
+30,Curve,P0,Seeded difficulty funnel,All 503 boards at 5000 trials with 0 violations,Passed
+31,Device,P1,Hand hold and cost cues,Readable on touch and with reduced motion,Pending
+32,Save,P0,V2 migration and write failure,Preserve medals preferences and temporary mode,Passed
+33,Retention,P1,Daily streak,One reward per UTC date and reset on missed day,Passed
+34,Retention,P1,Harbor and cats,Verified first restoration and milestone grant,Passed
+35,Device,P1,Share daily,Clipboard or selectable fallback,Pending
+36,Rules,P0,R09 barnacles,Break on edge contact before drift,Passed
+37,Rules,P0,R10 twin docks,Either port and simultaneous deliveries count,Passed
+38,Rules,P0,R11 colors,Reject wrong dock and allow matching,Passed
+39,Rules,P0,R12 tide buoy,Drift then reverse once and preserve preview,Passed
+40,Rules,P0,R13 Endless,Reproducible verification and bounded fallback,Passed
+41,Device,P1,Colorblind geometry and classic skin,Distinguishable in grayscale,Pending
+42,Device,P1,Haptics and six Mica expressions,Opt in only and no motion flashes,Pending
+43,Audio,P1,District leads and Expert,Meows duck score and return without queued beats,Pending
+44,Desktop,P1,Staggered stars particles and arcs,No doubled input after transitions,Pending
+45,Performance,P1,800x450 Chrome 4x,Final average 36.4 fps p95 49.5 ms peak gap 783.2 ms versus 55 fps target,Failed
+46,Integration,P0,Platform adapter mocks,Post-V03 safe transitions plus cooldown no-fill blocking and duplicate callbacks,Passed
+47,Full,P0,CrazyGames preview,Real mute cloud sync and rewarded interruptions,Pending
+48,Desktop,P1,Localized layouts,9 languages at 5 widths and 14 HUD captures each for en fr and ru,Passed
+49,Desktop,P1,Font cmap scan,Barlow for Turkish and Polish plus system Cyrillic fallback,Passed
+50,Localization,P1,Native copy review,Verify eight translated packs in context,Pending
+51,Debug,P1,Playtest build,Query activates solver and CSV with all eight events and basic omits logger,Passed
+52,Desktop,P0,Embedded nested path,Play and rotate without losing cells or battery,Passed
+53,Desktop,P1,Shortcuts and results,H U M R Enter in nested path with M opening result map,Passed
+54,Desktop,P0,Recovery at five widths,Rewind visible at 320 390 568 800 and 1280,Passed
+55,Desktop,P1,Reset,Reset confirmed before clearing medals and older records preserved,Passed
+56,Desktop,P1,Coin shop,First purchase costs coins and re-equipping is free,Passed
+57,Desktop,P1,Endless,Mode loads from map with hint disabled,Passed
+58,Desktop,P1,Daily Share and replay,Clipboard or fallback and no duplicate wallet credit,Passed
+59,Media,P1,Covers and previews,Two variants x three PNG sizes and two silent 528-frame v4 previews decoded in Chrome,Passed
+60,Device,P1,Low power mode,Check focus and motion across orientation changes,Pending
+61,Device,P0,Host platform storage and audio,Mute and cloud consistency during real interruptions,Pending
+62,Feedback,P1,Day one cohort,Measure one minute conversion playtime next day return and CTR,Pending
+63,Device,P1,Long session on low memory hardware,No progressive memory increase across 30 runs,Pending
+64,Release,P0,Offline basic,426500 bytes SHA-256 7ef81134a69e9b4082a814eaceba97d56e30edc2faa6ee09dcfec866e0eea058,Passed
+65,Release,P0,Offline preflight,Single index.html with no answer data SDK ad loader or debug logger,Passed
+66,Desktop,P1,Node 24.22.3,39 tests - N07 peak 69198 states and worst Node cold solve 625.95 ms,Passed
+67,Desktop,P1,Daily bands,371 unique UTC assignments with Saturday and Sunday in top two bands,Passed
+68,Desktop,P1,Runtime solver budget,5 ms cooperative target and 20000 states for V and S with 80000 for N and O,Passed
+69,Device,P1,Solver responsiveness,Profile search slice duration and GC on low-end phones,Pending
+70,Desktop,P1,Art breakpoints,21 viewport checks with Chrome and Edge doing full UI trace replay,Passed
+71,Release,P1,CrazyGames Basic ads off,426833 bytes SHA-256 f6b2e5821065202d90a1f5932e45357a9a4aeaf841efeca33fd51e5739a43bd7,Passed
+72,Performance,P1,300-board soak,1532 DOM nodes and 88 listeners at every 30-board checkpoint,Passed
+73,Performance,P1,Post-GC heap,4559636 to 4757600 bytes from board 30 to 300 so zero growth is not established,Failed
+74,Performance,P1,Phase 15 cold loads,Ten throttled network trials median 604.5 ms and max 1071 ms,Passed
+75,Device,P1,Assistive technology,Check announced recovery focus and controls with VoiceOver or TalkBack,Pending
+76,Logic,P0,60 144 165 Hz synthetic schedules,Identical SHA-256 8b67a74259ea7cfef8138c28369d1e84d1b72df1aead1dba0af1d7ec0f90c458 for 2285 timestamped states each,Passed
+77,Device,P1,iOS AudioContext resume on release and interruption,Not run because physical iOS Safari is unavailable,Pending
+78,Compliance,P0,Preflight basic and SDK packages,No fullscreen promotion external links or absolute resource paths and user-select none,Passed
+79,Release,P0,CrazyGames Full ads on,434434 bytes SHA-256 b25c1812e6301351ce6bd7da5e825d6eeff3620b0284819265656a59454c9180,Passed
+80,Save,P0,V4 migration,Do not mutate v3 and convert unspent balance once at 25 coins per star,Passed
+81,Economy,P0,Wallet,Check rated payouts and first-clear multiplier plus no repeat Endless payout after undo,Passed
+82,Economy,P0,Token spending,Start with three plus first hint free V01 to V10 and purchase for 80,Passed
+83,Economy,P0,Daily gifts,Claim once across reload plus extra once and tokens on days 3 and 7,Passed
+84,Economy,P1,UTC missions,Three distinct missions per day and no duplicate payouts across reloads,Passed
+85,Rules,P0,Rescue rule R14,Prove refilled state and reject unknown flat loss or repeat offer,Passed
+86,Rules,P0,Skip rule R15,Three failures then one payment and no medals,Passed
+87,Rules,P0,Nudge rule R16,Use a proven group on V01 to V16 and hide unknown results,Passed
+88,Desktop,P0,Tap buffer,At most one buffered distinct tap and no duplicate same-cell tap,Passed
+89,Full,P0,Mocked browser SDK,Five optional video placements and banner cleanup with ads-off and offline paths,Passed in mocks
+90,Device,P1,High refresh hardware,Not run because physical 144 Hz and 165 Hz displays were unavailable,Pending
+91,Performance,P1,Input lock,Chrome burst once cold 1965 ms versus warm 450 321 323 ms to second commit - 310 or 365 ms programmed,Failed
+92,Media,P1,160 px title,Reviewed art/thumbnail-check.png for both variants in all three ratios,Passed
+93,Desktop,P1,Repeated rapid clicks,One initial and one buffered distinct move plus skippable finale and Space on focused Next,Passed
+94,Device,P1,Real touch input lock,Not run because mobile hardware unavailable,Pending
+95,Phase 17 copy,P2,es localization,Check meaning and harbor voice with a native speaker,needs native review
+96,Phase 17 copy,P2,pt localization,Check meaning and harbor voice with a native speaker,needs native review
+97,Phase 17 copy,P2,fr localization,Check meaning and harbor voice with a native speaker,needs native review
+98,Phase 17 copy,P2,de localization,Check meaning and harbor voice with a native speaker,needs native review
+99,Phase 17 copy,P2,tr localization,Check meaning and harbor voice with a native speaker,needs native review
+100,Phase 17 copy,P2,ru localization,Check meaning and harbor voice with a native speaker,needs native review
+101,Phase 17 copy,P2,it localization,Check meaning and harbor voice with a native speaker,needs native review
+102,Phase 17 copy,P2,pl localization,Check meaning and harbor voice with a native speaker,needs native review
+103,Phase 17 audio,P1,Offline Chrome 48 kHz 2 seconds mono max sliders,Full score and overlapping actions peak -5.81 dBFS RMS -22.22 dBFS below -1 dBFS,Passed
+104,Phase 17 audio,P2,13 isolated effects including menu dock and win,Sample peaks -17.68 to -11.95 dBFS and RMS -42.24 to -31.90 dBFS see evidence/mix.csv,Measured
+105,Phase 17 final,P0,Protected inputs,Engine levels proofs and opening equal cf8276f byte for byte,Passed
+106,Phase 17 final,P0,Release gates,22 commands exited zero including 41 tests and 503 boards x 5000 playouts,Passed
+107,Phase 17 final,P1,Throttled V01 800x450,55 fps required - 51 fps in final gate and 46.9 in separate run,Failed
+108,Phase 17 final,P1,Expert trusted clicks 4x,55 fps required - 54.62 fps over 24 actual moves,Failed
+109,Phase 17 final,P1,V51 ten tile finish with audio 4x,55 fps required - 46.1 fps in three restart cycles,Failed
+110,Phase 17 final,P1,V51 input lock 4x,6 sampled inputs between 279 and 380 ms plus 6 reduced inputs at most 193 ms,Passed
+111,Phase 17 final,P1,Reduced motion,Zero animations observed with audio running in V51,Passed
+112,Phase 17 final,P1,Visible text 4.5 to 1,5445 offline and 33 mock portal points - minimum 5.88 to 1,Passed
+113,Phase 17 final,P1,Focus and color cues,Tab outlines in three surfaces and four separate shapes after reload,Passed
+114,Phase 17 final,P1,Mock reward error,No grant or debit on adError and watch removed,Passed
+115,Phase 17 final,P2,Gallery,39 views and 75 pairs with mouse and keyboard checks,Passed
+116,Phase 17 human,P1,Playtest,Five new and five puzzle players - script prepared,Not run
+117,Phase 17 hardware,P1,Portal hardware and native devices,Live ads portal transcode touch timing and device frame rates,Not run

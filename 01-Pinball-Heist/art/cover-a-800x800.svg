@@ -1,0 +1,344 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDE0"/>
+      <stop offset="35%" stop-color="#FFE047"/>
+      <stop offset="72%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="creamText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="brassMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF7CC"/>
+      <stop offset="28%" stop-color="#F5C542"/>
+      <stop offset="70%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#78350F"/>
+    </linearGradient>
+    <linearGradient id="brassVertical" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE875"/>
+      <stop offset="50%" stop-color="#E5A93B"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <radialGradient id="blastCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="24%" stop-color="#FFF7B2"/>
+      <stop offset="50%" stop-color="#FFD026"/>
+      <stop offset="76%" stop-color="#FF6B1A"/>
+      <stop offset="100%" stop-color="#FF4500" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="overchargeGlow" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="25%" stop-color="#FFF7A8"/>
+      <stop offset="58%" stop-color="#FFD84D"/>
+      <stop offset="88%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </radialGradient>
+    <radialGradient id="cyanOrb" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#E0F7FF"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="75%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0C4A6E"/>
+    </radialGradient>
+    <radialGradient id="fireOrb" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="35%" stop-color="#FF7B29"/>
+      <stop offset="75%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#7F1D1D"/>
+    </radialGradient>
+    <radialGradient id="mintOrb" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#DCFCE7"/>
+      <stop offset="35%" stop-color="#34D399"/>
+      <stop offset="78%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </radialGradient>
+    <radialGradient id="goggleLens" cx="36%" cy="34%" r="66%">
+      <stop offset="0%" stop-color="#E0FFFF"/>
+      <stop offset="38%" stop-color="#22D3EE"/>
+      <stop offset="80%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#164E63"/>
+    </radialGradient>
+    <linearGradient id="furMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="55%" stop-color="#64748B"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="coinGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFBE6"/>
+      <stop offset="30%" stop-color="#FFD84D"/>
+      <stop offset="78%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#A16207"/>
+    </linearGradient>
+    <linearGradient id="scarfGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  
+    <radialGradient id="bgA" cx="63%" cy="49%" r="85%">
+      <stop offset="0%" stop-color="#9A3B10"/>
+      <stop offset="30%" stop-color="#283553"/>
+      <stop offset="70%" stop-color="#132238"/>
+      <stop offset="100%" stop-color="#09101E"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bgA)"/>
+  <polygon points="504,392 1624.0,392.0 1619.8,489.3" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 1591.5,660.0 1564.1,753.5" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 1495.7,912.5 1446.7,996.7" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 1342.3,1134.7 1274.6,1204.7" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 1140.2,1313.7 1057.7,1365.5" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 901.2,1439.2 808.7,1469.8" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 639.0,1503.8 541.9,1511.4" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 369.0,1503.8 272.9,1487.9" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 106.8,1439.2 17.4,1400.7" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 -132.2,1313.7 -209.9,1255.0" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 -334.3,1134.7 -395.7,1059.0" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 -487.7,912.5 -529.2,824.4" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 -583.5,660.0 -602.6,564.5" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 -616.0,392.0 -611.8,294.7" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 -583.5,124.0 -556.1,30.5" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 -487.7,-128.5 -438.7,-212.7" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 -334.3,-350.7 -266.6,-420.7" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 -132.2,-529.7 -49.7,-581.5" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 106.8,-655.2 199.3,-685.8" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 369.0,-719.8 466.1,-727.4" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 639.0,-719.8 735.1,-703.9" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 901.2,-655.2 990.6,-616.7" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 1140.2,-529.7 1217.9,-471.0" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 1342.3,-350.7 1403.7,-275.0" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 1495.7,-128.5 1537.2,-40.4" fill="#FFD84D" opacity="0.17"/><polygon points="504,392 1591.5,124.0 1610.6,219.5" fill="#FFD84D" opacity="0.17"/>
+  <circle cx="504" cy="392" r="448.00000000000006" fill="url(#blastCore)"/>
+
+  <!-- Clean Dark Pinball Cabinet Base (no stray horizon line behind tail!) -->
+  <polygon points="0,592 800,448.00000000000006 800,800 0,800" fill="#0D192B" opacity="0.78"/>
+
+  <!-- EXPLODING CIRCULAR VAULT CHAMBER + BLOWN-OFF HINGED DOOR -->
+  <g transform="translate(504.0,392.0) scale(0.800)">
+    <!-- Jagged Multi-Layered Comic Explosion Burst Behind Chamber -->
+    <polygon points="262.1,39.1 162.1,62.2 190.1,121.4 103.5,106.7 153.0,224.3 66.0,169.9 43.9,231.6 -6.9,159.9 -55.1,278.1 -78.2,178.1 -137.4,206.1 -122.7,119.5 -240.3,169.0 -185.9,82.0 -247.6,59.9 -175.9,9.1 -294.1,-39.1 -194.1,-62.2 -222.1,-121.4 -135.5,-106.7 -185.0,-224.3 -98.0,-169.9 -75.9,-231.6 -25.1,-159.9 23.1,-278.1 46.2,-178.1 105.4,-206.1 90.7,-119.5 208.3,-169.0 153.9,-82.0 215.6,-59.9 143.9,-9.1" fill="#FF6B1A" stroke="#141926" stroke-width="8" stroke-linejoin="round"/>
+    <polygon points="206.3,89.8 116.2,92.1 121.4,151.1 51.2,119.1 52.4,229.8 -5.6,160.8 -48.5,201.6 -67.2,126.8 -153.0,196.7 -135.2,108.4 -193.9,100.4 -147.1,39.0 -255.3,15.5 -175.1,-25.6 -205.4,-76.5 -128.3,-78.2 -177.3,-177.4 -95.2,-140.3 -74.3,-195.8 -24.9,-136.5 22.1,-236.7 44.4,-149.4 100.7,-167.6 85.2,-92.0 192.8,-117.8 138.4,-46.0 187.8,-13.2 119.1,21.7" fill="#FFE047" stroke="#141926" stroke-width="6" stroke-linejoin="round"/>
+
+    <!-- Breached Dark Steel Vault Cavity Pouring Molten Light -->
+    <circle cx="-38" cy="2" r="186" fill="#141926"/>
+    <circle cx="-38" cy="2" r="168" fill="#475569" stroke="#141926" stroke-width="6"/>
+    <circle cx="-38" cy="2" r="142" fill="url(#blastCore)"/>
+    <circle cx="-38" cy="2" r="98" fill="#FFFDE0" opacity="0.92"/>
+
+    <!-- Flying Sheared Bolts, Gears & Steel Shards -->
+    <polygon points="-208,-78 -154,-102 -170,-42" fill="#E5A93B" stroke="#141926" stroke-width="5"/>
+    <polygon points="150,-176 202,-206 184,-138" fill="#FFE066" stroke="#141926" stroke-width="5"/>
+    <polygon points="-196,95 -148,132 -162,72" fill="#94A3B8" stroke="#141926" stroke-width="5"/>
+    <rect x="-132" y="-194" width="26" height="14" rx="4" transform="rotate(-35 -132 -194)" fill="#CBD5E1" stroke="#141926" stroke-width="4"/>
+    <rect x="64" y="-198" width="24" height="14" rx="4" transform="rotate(28 64 -198)" fill="#CBD5E1" stroke="#141926" stroke-width="4"/>
+
+    <!-- Heavy Golden Vault Door BLASTED WIDE OPEN TO THE RIGHT (Clear Separation From Cavity!) -->
+    <g transform="translate(112, 12) rotate(24) scale(0.74, 0.98)">
+      <ellipse cx="0" cy="0" rx="166" ry="178" fill="#141926"/>
+      <ellipse cx="0" cy="0" rx="152" ry="164" fill="url(#brassMetal)"/>
+      <ellipse cx="0" cy="0" rx="118" ry="126" fill="#1E293B" stroke="#141926" stroke-width="6"/>
+      <g stroke="#FFE066" stroke-width="16" stroke-linecap="round">
+        <line x1="-92" y1="0" x2="92" y2="0"/><line x1="0" y1="-98" x2="0" y2="98"/>
+        <line x1="-66" y1="-70" x2="66" y2="70"/><line x1="66" y1="-70" x2="-66" y2="70"/>
+      </g>
+      <circle r="40" fill="#141926"/><circle r="29" fill="#FFD84D"/>
+    </g>
+  </g>
+
+  <!-- Continuous Connected Ricochet Beams: Flippers -> Cyan Prism -> Orbs! -->
+  <path d="M 378.4,708 Q 391.6,540.8 427.2,361.6 Q 515.6,302 604,292"
+        fill="none" stroke="#38BDF8" stroke-width="20" stroke-linecap="round" opacity="0.48"/>
+  <path d="M 378.4,708 Q 391.6,540.8 427.2,361.6 Q 515.6,302 604,292"
+        fill="none" stroke="#E0F7FF" stroke-width="8" stroke-linecap="round"/>
+
+  <path d="M 458.3,708 Q 577,524.4 552,494.4 Q 517.6,435.6 497.6,385.6"
+        fill="none" stroke="#FF6B2B" stroke-width="18" stroke-linecap="round" opacity="0.52"/>
+  <path d="M 458.3,708 Q 577,524.4 552,494.4 Q 517.6,435.6 497.6,385.6"
+        fill="none" stroke="#FEF08A" stroke-width="7" stroke-linecap="round"/>
+
+  <path d="M 427.2,361.6 L 380,300" fill="none" stroke="#34D399" stroke-width="14" stroke-linecap="round" opacity="0.72"/>
+
+  <!-- Unobstructed Glowing x2 Cyan Prism + Tesla Bumper + Dense Orbs -->
+  <g transform="translate(427.2,361.6) rotate(-24) scale(0.736)">
+    <polygon points="-108,0 -72,-30 72,-30 108,0 72,30 -72,30" fill="#141926"/>
+    <polygon points="-96,0 -66,-22 66,-22 96,0 66,22 -66,22" fill="#06B6D4"/>
+    <polygon points="-66,-22 10,-22 -24,22 -66,22" fill="#CFFAFE" opacity="0.92"/>
+    <line x1="-70" y1="0" x2="70" y2="0" stroke="#FFFFFF" stroke-width="4" opacity="0.6"/>
+  </g>
+  <g transform="translate(624.0,480.0)">
+    <circle r="33.2" fill="#141926"/>
+    <circle r="27.2" fill="url(#cyanOrb)"/>
+    <circle r="13.1" fill="#FEF08A" stroke="#141926" stroke-width="4"/>
+  </g>
+  <g transform="translate(497.6,385.6)">
+    <circle r="46.4" fill="#FFD84D" opacity="0.34"/>
+    
+    <circle r="38.6" fill="#141926"/>
+    <circle r="33.6" fill="url(#overchargeGlow)"/>
+    <ellipse cx="-10.1" cy="-10.8" rx="11.4" ry="6.7" transform="rotate(-32 -10.1 -10.8)" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+  <g transform="translate(604.0,292.0)">
+    <circle r="35.3" fill="#38BDF8" opacity="0.34"/>
+    <g stroke="#141926" stroke-width="4" fill="#E2E8F0">
+    <rect x="-5.1" y="-31.7" width="10.2" height="10.2" rx="3" transform="rotate(0)"/><rect x="-5.1" y="-31.7" width="10.2" height="10.2" rx="3" transform="rotate(45)"/><rect x="-5.1" y="-31.7" width="10.2" height="10.2" rx="3" transform="rotate(90)"/><rect x="-5.1" y="-31.7" width="10.2" height="10.2" rx="3" transform="rotate(135)"/><rect x="-5.1" y="-31.7" width="10.2" height="10.2" rx="3" transform="rotate(180)"/><rect x="-5.1" y="-31.7" width="10.2" height="10.2" rx="3" transform="rotate(225)"/><rect x="-5.1" y="-31.7" width="10.2" height="10.2" rx="3" transform="rotate(270)"/><rect x="-5.1" y="-31.7" width="10.2" height="10.2" rx="3" transform="rotate(315)"/>
+  </g>
+    <circle r="30.6" fill="#141926"/>
+    <circle r="25.6" fill="url(#cyanOrb)"/>
+    <ellipse cx="-7.7" cy="-8.2" rx="8.7" ry="5.1" transform="rotate(-32 -7.7 -8.2)" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+  <g transform="translate(380.0,300.0)">
+    <circle r="28.7" fill="#FF6B2B" opacity="0.34"/>
+    
+    <circle r="25.8" fill="#141926"/>
+    <circle r="20.8" fill="url(#fireOrb)"/>
+    <ellipse cx="-6.2" cy="-6.7" rx="7.1" ry="4.2" transform="rotate(-32 -6.2 -6.7)" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+  <g transform="translate(552.0,494.4)">
+    <circle r="30.9" fill="#FFD84D" opacity="0.34"/>
+    
+    <circle r="27.4" fill="#141926"/>
+    <circle r="22.4" fill="url(#mintOrb)"/>
+    <ellipse cx="-6.7" cy="-7.2" rx="7.6" ry="4.5" transform="rotate(-32 -6.7 -7.2)" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+
+  <g transform="translate(64.0,272.0) rotate(-18)">
+    <ellipse rx="28.0" ry="25.1" fill="#141926"/>
+    <ellipse rx="24.0" ry="21.1" fill="url(#coinGold)"/>
+    <ellipse rx="17.3" ry="14.9" fill="none" stroke="#B45309" stroke-width="2.4"/>
+    <ellipse cx="-6.0" cy="-5.8" rx="8.2" ry="4.8" transform="rotate(-25 -6.0 -5.8)" fill="#FFFFFF" opacity="0.85"/>
+  </g><g transform="translate(144.0,720.0) rotate(-12)">
+    <ellipse rx="26.0" ry="23.4" fill="#141926"/>
+    <ellipse rx="22.0" ry="19.4" fill="url(#coinGold)"/>
+    <ellipse rx="15.8" ry="13.6" fill="none" stroke="#B45309" stroke-width="2.2"/>
+    <ellipse cx="-5.5" cy="-5.3" rx="7.5" ry="4.4" transform="rotate(-25 -5.5 -5.3)" fill="#FFFFFF" opacity="0.85"/>
+  </g><g transform="translate(304.0,272.0) rotate(10)">
+    <ellipse rx="26.0" ry="23.4" fill="#141926"/>
+    <ellipse rx="22.0" ry="19.4" fill="url(#coinGold)"/>
+    <ellipse rx="15.8" ry="13.6" fill="none" stroke="#B45309" stroke-width="2.2"/>
+    <ellipse cx="-5.5" cy="-5.3" rx="7.5" ry="4.4" transform="rotate(-25 -5.5 -5.3)" fill="#FFFFFF" opacity="0.85"/>
+  </g><g transform="translate(736.0,240.0) rotate(18)">
+    <ellipse rx="30.0" ry="26.9" fill="#141926"/>
+    <ellipse rx="26.0" ry="22.9" fill="url(#coinGold)"/>
+    <ellipse rx="18.7" ry="16.1" fill="none" stroke="#B45309" stroke-width="2.6"/>
+    <ellipse cx="-6.5" cy="-6.2" rx="8.8" ry="5.2" transform="rotate(-25 -6.5 -6.2)" fill="#FFFFFF" opacity="0.85"/>
+  </g><g transform="translate(736.0,608.0) rotate(12)">
+    <ellipse rx="38.0" ry="33.9" fill="#141926"/>
+    <ellipse rx="34.0" ry="29.9" fill="url(#coinGold)"/>
+    <ellipse rx="24.5" ry="21.1" fill="none" stroke="#B45309" stroke-width="3.4"/>
+    <ellipse cx="-8.5" cy="-8.2" rx="11.6" ry="6.8" transform="rotate(-25 -8.5 -8.2)" fill="#FFFFFF" opacity="0.85"/>
+  </g><g transform="translate(432.0,592.0) rotate(-12)">
+    <ellipse rx="26.0" ry="23.4" fill="#141926"/>
+    <ellipse rx="22.0" ry="19.4" fill="url(#coinGold)"/>
+    <ellipse rx="15.8" ry="13.6" fill="none" stroke="#B45309" stroke-width="2.2"/>
+    <ellipse cx="-5.5" cy="-5.3" rx="7.5" ry="4.4" transform="rotate(-25 -5.5 -5.3)" fill="#FFFFFF" opacity="0.85"/>
+  </g><g transform="translate(528.0,608.0) rotate(22)">
+    <ellipse rx="28.0" ry="25.1" fill="#141926"/>
+    <ellipse rx="24.0" ry="21.1" fill="url(#coinGold)"/>
+    <ellipse rx="17.3" ry="14.9" fill="none" stroke="#B45309" stroke-width="2.4"/>
+    <ellipse cx="-6.0" cy="-5.8" rx="8.2" ry="4.8" transform="rotate(-25 -6.0 -5.8)" fill="#FFFFFF" opacity="0.85"/>
+  </g><g transform="translate(688.0,528.0) rotate(10)">
+    <ellipse rx="28.0" ry="25.1" fill="#141926"/>
+    <ellipse rx="24.0" ry="21.1" fill="url(#coinGold)"/>
+    <ellipse rx="17.3" ry="14.9" fill="none" stroke="#B45309" stroke-width="2.4"/>
+    <ellipse cx="-6.0" cy="-5.8" rx="8.2" ry="4.8" transform="rotate(-25 -6.0 -5.8)" fill="#FFFFFF" opacity="0.85"/>
+  </g><g transform="translate(624.0,576.0) rotate(16)">
+    <ellipse rx="26.0" ry="23.4" fill="#141926"/>
+    <ellipse rx="22.0" ry="19.4" fill="url(#coinGold)"/>
+    <ellipse rx="15.8" ry="13.6" fill="none" stroke="#B45309" stroke-width="2.2"/>
+    <ellipse cx="-5.5" cy="-5.3" rx="7.5" ry="4.4" transform="rotate(-25 -5.5 -5.3)" fill="#FFFFFF" opacity="0.85"/>
+  </g>
+  <g transform="translate(208,504) scale(1.26,1.26)">
+    <ellipse cx="0" cy="4" rx="108" ry="112" fill="#FFE066" opacity="0.22"/>
+
+    <!-- Bushy Ringed Raccoon Tail (tightened safe sweep so it never clips edges) -->
+    <g transform="translate(-62, 46) rotate(22)">
+      <path d="M 0,40 C -38,32 -70,-8 -52,-60 C -42,-88 -10,-96 6,-72 C 22,-48 -4,-6 18,22 Z"
+            fill="#E2E8F0" stroke="#141926" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M 10,-68 Q -20,-84 -46,-62 Q -52,-48 -42,-42 Q -18,-58 12,-50 Z" fill="#0B101B"/>
+      <path d="M 10,-30 Q -24,-40 -54,-22 Q -56,-6 -46,4 Q -18,-12 10,-6 Z" fill="#0B101B"/>
+      <path d="M 14,10 Q -18,4 -42,18 Q -36,34 -20,38 Q -2,26 16,28 Z" fill="#0B101B"/>
+      <ellipse cx="-20" cy="-74" rx="14" ry="8" fill="#0B101B"/>
+      <path d="M -42,-52 C -54,-32 -52,-4 -36,22" fill="none" stroke="#FFF7CC" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+    </g>
+
+    <!-- Dynamic Bandit Torso + Mechanic Vest -->
+    <path d="M -50,52 Q -56,102 -40,122 L 42,122 Q 58,100 50,52 Z" fill="#334155" stroke="#141926" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M -34,62 L -24,118 L 24,118 L 34,62 Z" fill="#1E293B" stroke="#141926" stroke-width="4"/>
+    <circle cx="-20" cy="84" r="5" fill="#FFD84D" stroke="#141926" stroke-width="2"/>
+    <circle cx="20" cy="84" r="5" fill="#FFD84D" stroke="#141926" stroke-width="2"/>
+
+    <!-- Billowing Emerald Mechanic Scarf (compact knot kept clear of flippers) -->
+    <path d="M -56,50 Q 0,72 58,48 Q 62,64 46,72 Q 0,88 -48,70 Q -62,64 -56,50 Z" fill="url(#scarfGrad)" stroke="#141926" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M -46,60 L -78,78 L -58,92 L -30,72 Z" fill="#059669" stroke="#141926" stroke-width="5.5" stroke-linejoin="round"/>
+
+    <!-- Shorter ROUNDED Raccoon Ears with Crisp Cream-White Outer Rims -->
+    <g>
+      <path d="M -56,-34 C -80,-62 -66,-92 -34,-84 C -18,-80 -14,-64 -20,-48 Z" fill="#F8FAFC" stroke="#141926" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M -52,-38 C -70,-58 -60,-80 -36,-74 C -26,-72 -22,-60 -26,-48 Z" fill="#334155"/>
+      <path d="M -47,-44 C -58,-56 -52,-69 -38,-66 C -32,-64 -30,-57 -33,-49 Z" fill="#0F172A"/>
+
+      <path d="M 56,-34 C 80,-62 66,-92 34,-84 C 18,-80 14,-64 20,-48 Z" fill="#F8FAFC" stroke="#141926" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M 52,-38 C 70,-58 60,-80 36,-74 C 26,-72 22,-60 26,-48 Z" fill="#334155"/>
+      <path d="M 47,-44 C 58,-56 52,-69 38,-66 C 32,-64 30,-57 33,-49 Z" fill="#0F172A"/>
+    </g>
+
+    <!-- Wide Diamond-Shaped Raccoon Head with Fluffy Cheek Tufts -->
+    <path d="M -68,-8 L -88,12 L -66,20 L -76,34 L -42,46 Q 0,64 42,46 L 76,34 L 66,20 L 88,12 L 68,-8 Q 60,-60 0,-62 Q -60,-60 -68,-8 Z"
+          fill="url(#furMid)" stroke="#141926" stroke-width="7" stroke-linejoin="round"/>
+
+    <!-- High-Contrast BRIGHT WHITE Cheek Fur & Brow Blazes -->
+    <path d="M -72,10 L -84,14 L -64,22 L -72,32 L -38,44 Q 0,58 38,44 L 72,32 L 64,22 L 84,14 L 72,10 Q 54,28 32,26 Q 0,8 -32,26 Q -54,28 -72,10 Z"
+          fill="#F8FAFC"/>
+    <path d="M -50,-22 Q -28,-38 -8,-24 Q -24,-18 -46,-14 Z" fill="#F8FAFC"/>
+    <path d="M 50,-22 Q 28,-38 8,-24 Q 24,-18 46,-14 Z" fill="#F8FAFC"/>
+    <path d="M -9,-56 L 9,-56 L 6,8 L -6,8 Z" fill="#1E293B"/>
+
+    <!-- Iconic JET-BLACK Bandit Eye Mask -->
+    <path d="M -66,-6 C -62,-24 -36,-28 -10,-16 C -4,-12 -2,6 -12,14 C -28,24 -58,22 -66,6 Z" fill="#090D16" stroke="#141926" stroke-width="3"/>
+    <path d="M 66,-6 C 62,-24 36,-28 10,-16 C 4,-12 2,6 12,14 C 28,24 58,22 66,6 Z" fill="#090D16" stroke="#141926" stroke-width="3"/>
+
+    <!-- Expressive Eyes -->
+    <ellipse cx="-28" cy="-2" rx="13" ry="12" fill="#FFFFFF" stroke="#141926" stroke-width="2.5"/>
+    <ellipse cx="28" cy="-2" rx="13" ry="12" fill="#FFFFFF" stroke="#141926" stroke-width="2.5"/>
+    <path d="M -41,-9 Q -28,-16 -15,-7" fill="none" stroke="#090D16" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 15,-7 Q 28,-16 41,-9" fill="none" stroke="#090D16" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="-23" cy="-1" r="6.5" fill="#141926"/>
+    <circle cx="33" cy="-1" r="6.5" fill="#141926"/>
+    <circle cx="-20" cy="-4" r="2.8" fill="#FFFFFF"/>
+    <circle cx="36" cy="-4" r="2.8" fill="#FFFFFF"/>
+    <circle cx="-26" cy="3" r="1.4" fill="#38BDF8"/>
+    <circle cx="30" cy="3" r="1.4" fill="#38BDF8"/>
+
+    <!-- Pointed Muzzle, Glossy Nose & Bandit Grin -->
+    <ellipse cx="0" cy="24" rx="27" ry="19" fill="#FFFFFF" stroke="#141926" stroke-width="4"/>
+    <ellipse cx="0" cy="14" rx="11.5" ry="8" fill="#0B101B"/>
+    <ellipse cx="-4" cy="11.5" rx="3.8" ry="2.2" fill="#FFFFFF" opacity="0.8"/>
+    <path d="M -17,26 Q 2,45 20,25 Q 2,32 -17,26 Z" fill="#7F1D1D" stroke="#141926" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M -13,27 Q 2,33 16,27 L 14,32 Q 2,36 -11,32 Z" fill="#FFFFFF"/>
+    <polygon points="9,29 15,28 12,37" fill="#FFFFFF" stroke="#141926" stroke-width="2"/>
+    <g stroke="#141926" stroke-width="2.5" stroke-linecap="round">
+      <line x1="-33" y1="22" x2="-57" y2="18"/><line x1="-33" y1="29" x2="-55" y2="31"/>
+      <line x1="33" y1="22" x2="57" y2="18"/><line x1="33" y1="29" x2="55" y2="31"/>
+    </g>
+
+    <!-- Oversized Brass Welding Goggles -->
+    <g transform="translate(0,-50) rotate(-6)">
+      <rect x="-64" y="-8" width="128" height="16" rx="7" fill="#78350F" stroke="#141926" stroke-width="5"/>
+      <circle cx="-27" cy="0" r="26" fill="url(#brassMetal)" stroke="#141926" stroke-width="5.5"/>
+      <circle cx="27" cy="0" r="26" fill="url(#brassMetal)" stroke="#141926" stroke-width="5.5"/>
+      <circle cx="-27" cy="0" r="17.5" fill="url(#goggleLens)" stroke="#141926" stroke-width="3.5"/>
+      <circle cx="27" cy="0" r="17.5" fill="url(#goggleLens)" stroke="#141926" stroke-width="3.5"/>
+      <circle cx="-21" cy="4" r="5" fill="#FFE066" opacity="0.85"/>
+      <circle cx="33" cy="4" r="5" fill="#FFE066" opacity="0.85"/>
+      <ellipse cx="-34" cy="-6" rx="6.5" ry="3.8" transform="rotate(-28 -34 -6)" fill="#FFFFFF" opacity="0.9"/>
+      <ellipse cx="20" cy="-6" rx="6.5" ry="3.8" transform="rotate(-28 20 -6)" fill="#FFFFFF" opacity="0.9"/>
+    </g>
+
+    
+    <g transform="translate(52, 66) rotate(-28)">
+      <rect x="-10" y="-20" width="66" height="32" rx="9" fill="url(#brassVertical)" stroke="#141926" stroke-width="5.5"/>
+      <rect x="44" y="-24" width="16" height="40" rx="5" fill="#FFE066" stroke="#141926" stroke-width="5"/>
+      <ellipse cx="68" cy="-4" rx="12" ry="15" fill="#FFF7CC" opacity="0.88"/>
+    </g>
+    <circle cx="-54" cy="82" r="18" fill="#D97706" stroke="#141926" stroke-width="5.5"/>
+    <circle cx="54" cy="74" r="19" fill="#D97706" stroke="#141926" stroke-width="5.5"/>
+    
+  </g>
+  <g transform="translate(416.0,720.0) scale(0.940)">
+    <polygon points="-235,-42 -22,6 -34,42 -246,-4" fill="url(#brassVertical)" stroke="#141926" stroke-width="10" stroke-linejoin="round"/>
+    <polygon points="-216,-28 -40,10 -44,23 -220,-15" fill="#DC2626"/>
+    <circle cx="-222" cy="-22" r="17" fill="#E2E8F0" stroke="#141926" stroke-width="6"/>
+
+    <polygon points="235,-42 22,6 34,42 246,-4" fill="url(#brassVertical)" stroke="#141926" stroke-width="10" stroke-linejoin="round"/>
+    <polygon points="216,-28 40,10 44,23 220,-15" fill="#DC2626"/>
+    <circle cx="222" cy="-22" r="17" fill="#E2E8F0" stroke="#141926" stroke-width="6"/>
+  </g>
+  <g transform="translate(400.0,108.0)">
+    <text x="0" y="11" text-anchor="middle" font-family="Rubik, sans-serif" font-weight="900" font-size="104" stroke="#090D16" stroke-width="24.96" stroke-linejoin="round" fill="#090D16">PINBALL</text>
+    <text x="0" y="102.52" text-anchor="middle" font-family="Rubik, sans-serif" font-weight="900" font-size="104" stroke="#090D16" stroke-width="24.96" stroke-linejoin="round" fill="#090D16">HEIST</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Rubik, sans-serif" font-weight="900" font-size="104" stroke="#141926" stroke-width="16.64" stroke-linejoin="round" fill="url(#goldText)">PINBALL</text>
+    <text x="0" y="0" text-anchor="middle" font-family="Rubik, sans-serif" font-weight="900" font-size="104" fill="url(#goldText)">PINBALL</text>
+    <text x="0" y="91.52" text-anchor="middle" font-family="Rubik, sans-serif" font-weight="900" font-size="104" stroke="#141926" stroke-width="16.64" stroke-linejoin="round" fill="url(#creamText)">HEIST</text>
+    <text x="0" y="91.52" text-anchor="middle" font-family="Rubik, sans-serif" font-weight="900" font-size="104" fill="url(#creamText)">HEIST</text>
+  </g>
+</svg>

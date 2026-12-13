@@ -1,0 +1,3 @@
+before Mock reward choice and error, 500 coins preserved, no hint grant
+after Mock reward choice and error, 500 coins preserved, no hint grant
+[{"screen":"video-choice","size":800,"count":18,"minimum":{"label":"Spend 80 coins","ratio":8.354,"fg":[18,51,65],"bg":[255,195,76]},"failures":[]},{"screen":"video-error","size":800,"count":15,"minimum":{"label":"Spend 80 coins","ratio":8.354,"fg":[18,51,65],"bg":[255,195,76]},"failures":[]}]

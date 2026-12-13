@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Pinball Heist</title>
+  <link rel="icon" href="data:," />
+  <!-- CRAZYGAMES_SDK_PLACEHOLDER -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Mobile Compact Top Bar (<740px) -->
+    <header class="mobile-top-bar" aria-label="Mobile Status" data-i18n-aria="a11y.mobileStatus">
+      <span id="m-gold" class="num-pill gold-pill">0 G</span>
+      <div class="m-fever-group" title="Fever" data-i18n-title="hud.feverMobile">
+        <span class="m-fever-lbl" data-i18n="hud.feverMobile">FEVER</span>
+        <div class="m-fever-wrap"><div id="m-fever-fill" class="fever-fill"></div></div>
+      </div>
+      <button id="m-pause-btn" class="brass-icon-btn icon-only-btn" type="button" aria-label="Pause" data-i18n-aria="a11y.pause"><svg class="gear-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13.5a7.9 7.9 0 0 0 .06-1.5c0-.51-.02-1.01-.06-1.5l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.4 7.4 0 0 0-2.6-1.5l-.36-2.54a.49.49 0 0 0-.49-.42h-3.84a.49.49 0 0 0-.49.42l-.36 2.54a7.4 7.4 0 0 0-2.6 1.5l-2.39-.96a.5.5 0 0 0-.6.22L2.71 8.28a.5.5 0 0 0 .12.64L4.86 10.5c-.04.49-.06.99-.06 1.5s.02 1.01.06 1.5l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32a.5.5 0 0 0 .6.22l2.39-.96c.78.63 1.66 1.14 2.6 1.5l.36 2.54c.04.24.25.42.49.42h3.84c.24 0 .45-.18.49-.42l.36-2.54c.94-.36 1.82-.87 2.6-1.5l2.39.96a.5.5 0 0 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58ZM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7Z"/></svg></button>
+    </header>
+
+    <!-- Desktop Left Wing (>=740px) -->
+    <aside class="wing left-wing" aria-label="Pip and Vault Bag" data-i18n-aria="a11y.leftWing">
+      <div class="console-panel pip-porthole-panel">
+        <div class="porthole-frame">
+          <canvas id="pip-porthole" width="72" height="72"></canvas>
+        </div>
+        <div class="porthole-meta">
+          <div class="panel-head" data-i18n="hud.pip">PIP</div>
+          <div id="pip-quip" class="pip-quip">Ready to crack!</div>
+        </div>
+      </div>
+
+      <div class="console-panel">
+        <div class="panel-head" data-i18n="hud.runLoot">RUN LOOT</div>
+        <div id="hud-daily-badge" class="daily-badge-pill hidden"></div>
+        <div class="stat-row">
+          <span id="lbl-hud-gold" class="stat-label" data-i18n="hud.gold">HEIST GOLD</span>
+          <span id="hud-gold" class="stat-val gold-text">0</span>
+        </div>
+        <div class="stat-row">
+          <span id="lbl-hud-combo" class="stat-label" data-i18n="hud.combo">COMBO</span>
+          <span id="hud-combo" class="stat-val">×0</span>
+        </div>
+        <div class="fever-block">
+          <div class="stat-row">
+            <span id="lbl-hud-fever" class="stat-label" data-i18n="hud.fever">FEVER TUBE</span>
+            <span id="hud-fever-pct" class="stat-val">0%</span>
+          </div>
+          <div class="fever-track"><div id="hud-fever-fill" class="fever-fill"></div></div>
+        </div>
+      </div>
+
+      <div class="console-panel">
+        <div class="panel-head">
+          <span data-i18n="hud.volley">VOLLEY QUEUE</span>
+          <span id="hud-orb-count" class="badge-chip">3 ORBS</span>
+        </div>
+        <div id="hud-volley" class="volley-strip"></div>
+      </div>
+
+      <div class="console-panel grow-panel">
+        <div class="panel-head" data-i18n="hud.fusions">FUSION TRACKER</div>
+        <div id="hud-fusions" class="fusion-list"></div>
+      </div>
+
+      <button id="btn-codex-open" class="brass-btn secondary-btn" type="button">CODEX 0/10</button>
+    </aside>
+
+    <!-- Center 4:5 Core Vault Arena -->
+    <main id="arena-stage" class="arena-stage">
+      <canvas id="game-canvas" width="600" height="750"></canvas>
+
+      <!-- Mobile Brass Status Deck (Portrait >= 600px height) -->
+      <div id="mobile-status-deck" class="mobile-status-deck">
+        <div id="m-daily-badge" class="daily-badge-pill hidden"></div>
+        <div class="m-deck-row">
+          <div class="m-porthole-wrap"><canvas id="m-pip-porthole" width="38" height="38"></canvas></div>
+          <span id="m-pip-quip" class="m-pip-quip">Ready to crack!</span>
+          <div id="m-wave-map" class="m-wave-map"></div>
+        </div>
+        <div class="m-deck-row">
+          <div id="m-status-pills" class="m-status-pills">
+            <span id="m-vault-pill" class="m-fusion-chip">VAULT 1 · D1</span>
+            <span id="m-flip-pill" class="m-fusion-chip ready">FLIPS 2/2</span>
+          </div>
+          <div class="m-deck-tools">
+            <button id="m-sfx-btn" class="brass-icon-btn" type="button">SFX</button>
+            <button id="m-codex-btn" class="brass-icon-btn" type="button" data-i18n="hud.codexShort">CODEX</button>
+            <button id="m-guide-btn" class="brass-icon-btn" type="button" aria-label="How to Play" data-i18n-aria="a11y.howToPlay" data-i18n="hud.guideShort">?</button>
+          </div>
+        </div>
+        <div id="m-contraptions" class="m-con-strip"></div>
+        <div id="m-fusion-row" class="m-fusion-row">
+          <span class="m-fusion-lbl" data-i18n="hud.fusionsMobile">FUSIONS</span>
+          <div id="m-fusions" class="m-fusions-strip"></div>
+        </div>
+      </div>
+
+      <!-- Mobile Bottom Control Strip (<740px or portrait) -->
+      <div class="mobile-bottom-bar">
+        <div id="m-volley" class="m-volley-mini"></div>
+        <div class="m-btn-group">
+          <button id="m-forge-btn" class="brass-icon-btn" type="button" data-i18n="hud.forgeShort">FORGE</button>
+          <button id="m-turbo-btn" class="brass-btn accent-btn small-btn" type="button">2× TURBO</button>
+        </div>
+      </div>
+
+      <!-- Non-Blocking Toast -->
+      <div id="toast-banner" class="toast-banner hidden" role="status"></div>
+
+      <!-- Heist Draft Overlay -->
+      <div id="overlay-draft" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Heist Draft" data-i18n-aria="draft.title">
+        <div class="overlay-card draft-shell">
+          <h2 id="draft-title" class="display-title" data-i18n="draft.title">HEIST DRAFT</h2>
+          <p class="sub-copy" data-i18n="draft.subtitle">Pick 1 upgrade for your machine</p>
+          <div id="draft-cards" class="draft-grid"></div>
+          <div class="draft-actions">
+            <!-- FULL -->
+            <button id="btn-greedy-draft" class="brass-btn gold-btn hidden" type="button" data-i18n="draft.takeAll">GREEDY DRAFT: TAKE ALL 3!</button>
+            <button id="btn-reroll-draft" class="brass-btn secondary-btn hidden" type="button" data-i18n="draft.reroll">BLACK MARKET REROLL</button>
+            <!-- /FULL -->
+            <button id="btn-draft-skip" class="brass-btn ghost-btn" type="button" data-i18n="draft.skip">SKIP</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Post-Boss Dilemma / Breach Receipt Overlay -->
+      <div id="overlay-dilemma" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Heist Result" data-i18n-aria="dilemma.haulLabel">
+        <div id="dilemma-card" class="overlay-card dilemma-shell">
+          <h2 id="dilemma-title" class="display-title">VAULT CRACKED!</h2>
+          <div id="dilemma-finale-banner" class="finale-banner hidden"></div>
+          <div class="haul-box">
+            <span class="haul-label" data-i18n="dilemma.haulLabel">RUN LOOT HAUL</span>
+            <span id="dilemma-haul" class="haul-amount">0 G</span>
+          </div>
+          <p id="dilemma-note" class="sub-copy">Depth-1 gold is 100% banked.</p>
+          <div class="dilemma-actions">
+            <!-- FULL -->
+            <button id="btn-shield-ad" class="brass-btn gold-btn hidden" type="button" data-i18n="dilemma.shieldAd">VAULT SHIELD REVIVE</button>
+            <button id="btn-double-haul-ad" class="brass-btn gold-btn hidden" type="button">2× HAUL</button>
+            <!-- /FULL -->
+            <button id="btn-double-down" class="brass-btn accent-btn hidden" type="button">DOUBLE DOWN · DEPTH 2 (×2)</button>
+            <button id="btn-bank-workshop" class="brass-btn primary-btn" type="button" data-i18n="dilemma.bankBtn">BANK &amp; WORKSHOP</button>
+            <button id="btn-retry-heist" class="brass-btn secondary-btn hidden" type="button" data-i18n="dilemma.retryBtn">RETRY HEIST</button>
+            <button id="btn-copy-receipt" class="brass-btn ghost-btn" type="button" data-i18n="dilemma.copyReceipt">COPY RECEIPT</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pip's Forge Workshop Hub Overlay -->
+      <div id="overlay-workshop" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Pip's Forge Workshop" data-i18n-aria="workshop.title">
+        <div class="overlay-card workshop-shell">
+          <div class="ws-header">
+            <div class="ws-title-group">
+              <div class="ws-title-flex">
+                <div class="ws-pip-wrap"><canvas id="ws-pip-porthole" width="40" height="40"></canvas></div>
+                <h2 class="display-title" data-i18n="workshop.title">PIP'S WORKSHOP</h2>
+              </div>
+              <div class="ws-user-row">
+                <img id="ws-user-avatar" class="user-avatar hidden" alt="" />
+                <span id="ws-user-badge" class="user-badge hidden"></span>
+                <button id="btn-sync-cloud" class="mini-link-btn hidden" type="button" data-i18n="workshop.syncCloud">SYNC CLOUD</button>
+              </div>
+            </div>
+            <div class="ws-header-right">
+              <div class="ws-gold-wrap">
+                <span class="ws-bank-lbl" data-i18n="workshop.vaultBank">VAULT BANK</span>
+                <span class="ws-gold-pill" id="ws-gold">0 G</span>
+              </div>
+              <button id="btn-ws-resume" class="brass-icon-btn ws-close-btn hidden" type="button" title="Resume Run" data-i18n-title="a11y.resumeRun" data-i18n-aria="a11y.resumeRun">X</button>
+            </div>
+          </div>
+
+          <div class="ws-tabs" role="tablist">
+            <button class="ws-tab active" data-tab="cannon" type="button" data-i18n="workshop.tabs.cannon">CANNON</button>
+            <button class="ws-tab" data-tab="blueprints" type="button" data-i18n="workshop.tabs.blueprints">FORGE</button>
+            <button class="ws-tab" data-tab="vaults" type="button" data-i18n="workshop.tabs.vaults">VAULTS</button>
+            <button class="ws-tab" data-tab="codex" type="button" data-i18n="workshop.tabs.codex">CODEX</button>
+          </div>
+
+          <div class="ws-body-wrap">
+            <div id="ws-body" class="ws-body"></div>
+            <div id="ws-scroll-hint" class="ws-scroll-hint hidden" data-i18n="workshop.scrollHint">SCROLL FOR MORE</div>
+          </div>
+
+          <div id="ws-daily-bar" class="ws-daily-bar"></div>
+
+          <div class="ws-footer">
+            <button id="btn-daily-heist" class="brass-btn accent-btn" type="button" data-i18n="workshop.dailyBtn">DAILY HEIST</button>
+            <!-- FULL -->
+            <button id="btn-airdrop-ad" class="brass-btn gold-btn hidden" type="button" data-i18n="workshop.airdropBtn">OVERCLOCK AIRDROP</button>
+            <!-- /FULL -->
+            <button id="btn-launch-heist" class="brass-btn primary-btn" type="button">CRACK VAULT 1</button>
+          </div>
+          <!-- FULL -->
+          <div id="banner-mobile" class="banner-slot mobile-banner hidden"></div>
+          <!-- /FULL -->
+        </div>
+      </div>
+
+      <!-- Settings / Pause Overlay -->
+      <div id="overlay-settings" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Settings" data-i18n-aria="settings.title">
+        <div class="overlay-card settings-shell">
+          <h2 id="settings-title" class="display-title" data-i18n="settings.title">SETTINGS</h2>
+          <div class="settings-scroll-body">
+            <div class="setting-row">
+              <span id="lbl-set-lang" data-i18n="settings.language">LANGUAGE</span>
+              <select id="set-lang" class="brass-select" aria-label="Language" data-i18n-aria="a11y.language"></select>
+            </div>
+            <label class="setting-row">
+              <span id="lbl-set-sfx" data-i18n="settings.sfxVol">SFX VOLUME</span>
+              <div class="range-wrap">
+                <input id="set-sfx" class="brass-range" type="range" min="0" max="1" step="0.05" value="0.75" />
+                <span id="set-sfx-val" class="setting-pct">75%</span>
+              </div>
+            </label>
+            <label class="setting-row">
+              <span id="lbl-set-music" data-i18n="settings.musicVol">MUSIC VOLUME</span>
+              <div class="range-wrap">
+                <input id="set-music" class="brass-range" type="range" min="0" max="1" step="0.05" value="0.55" />
+                <span id="set-music-val" class="setting-pct">55%</span>
+              </div>
+            </label>
+            <div class="setting-row">
+              <span id="lbl-set-aim" data-i18n="settings.aimStyle">AIM STYLE</span>
+              <div class="seg-group" role="group" aria-label="Aim Style" data-i18n-aria="a11y.aimStyle">
+                <button id="set-aim-direct" class="seg-btn active" type="button" data-i18n="settings.aimDirect">DIRECT</button>
+                <button id="set-aim-slingshot" class="seg-btn" type="button" data-i18n="settings.aimSlingshot">SLINGSHOT</button>
+              </div>
+            </div>
+            <label class="setting-check">
+              <span id="lbl-set-damage" data-i18n="settings.damageNumbers">DAMAGE NUMBERS</span>
+              <input id="set-damage-nums" class="brass-toggle" type="checkbox" checked />
+            </label>
+            <label class="setting-check">
+              <span id="lbl-set-turbo" data-i18n="settings.fastAutoTurbo">FAST AUTO-TURBO</span>
+              <input id="set-fast-turbo" class="brass-toggle" type="checkbox" />
+            </label>
+            <label class="setting-check">
+              <span id="lbl-set-reduced" data-i18n="settings.reducedMotion">REDUCED SHAKE &amp; FLASH</span>
+              <input id="set-reduced" class="brass-toggle" type="checkbox" />
+            </label>
+            <label class="setting-check">
+              <span id="lbl-set-colorblind" data-i18n="settings.colorblind">COLORBLIND SHAPE BADGES</span>
+              <input id="set-colorblind" class="brass-toggle" type="checkbox" />
+            </label>
+          </div>
+          <div class="settings-sticky-footer">
+            <div class="settings-actions">
+              <button id="btn-resume" class="brass-btn primary-btn" type="button" data-i18n="settings.resume">RESUME</button>
+              <div class="settings-sub-actions">
+                <button id="btn-open-guide" class="brass-btn secondary-btn" type="button" data-i18n="settings.howToPlay">HOW TO PLAY</button>
+                <button id="btn-go-workshop" class="brass-btn secondary-btn" type="button" data-i18n="settings.abort">WORKSHOP</button>
+              </div>
+              <button id="btn-restart" class="brass-btn ghost-btn" type="button" data-i18n="settings.restart">RESTART HEIST</button>
+            </div>
+            <div class="settings-footer-meta">
+              <span id="settings-save-status" class="save-status-pill">LOCAL SAVE</span>
+              <button id="btn-reset-save" class="danger-link-btn" type="button" data-i18n="settings.resetSave">RESET SAVE</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Heist Briefing / How to Play Overlay -->
+      <div id="overlay-guide" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Heist Briefing" data-i18n-aria="guide.title">
+        <div class="overlay-card guide-shell">
+          <div class="ws-header guide-header">
+            <div class="ws-title-flex">
+              <div class="ws-pip-wrap"><canvas id="guide-pip-porthole" width="40" height="40"></canvas></div>
+              <div class="guide-title-wrap">
+                <h2 id="guide-title" class="display-title" data-i18n="guide.title">HEIST BRIEFING</h2>
+                <p id="guide-subtitle" class="guide-sub" data-i18n="guide.subtitle">Crack the vault before enemies cross the danger line.</p>
+              </div>
+            </div>
+            <button id="btn-guide-close" class="brass-icon-btn ws-close-btn" type="button" aria-label="Close" data-i18n-aria="a11y.close" data-i18n-title="a11y.close">X</button>
+          </div>
+          <div class="guide-scroll-body">
+            <div id="guide-cards" class="guide-cards"></div>
+            <div class="guide-controls-box">
+              <div id="guide-controls-title" class="guide-controls-title" data-i18n="guide.controlsTitle">CONTROLS</div>
+              <div id="guide-controls-grid" class="guide-controls-grid"></div>
+            </div>
+          </div>
+          <button id="btn-guide-gotit" class="brass-btn primary-btn guide-gotit-btn" type="button" data-i18n="guide.gotIt">GOT IT · RESUME</button>
+        </div>
+      </div>
+
+      <!-- Abandon Heist Confirmation Overlay -->
+      <div id="overlay-confirm" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Confirm Abandon Heist" data-i18n-aria="confirm.abandonTitle">
+        <div class="overlay-card confirm-shell">
+          <h2 class="display-title">ABANDON HEIST?</h2>
+          <p id="confirm-message" class="sub-copy">Abandon current heist? Run loot will be lost.</p>
+          <p id="confirm-subnote" class="sub-copy"></p>
+          <div class="confirm-actions">
+            <button id="btn-confirm-cancel" class="brass-btn secondary-btn" type="button" data-i18n="confirm.cancel">CANCEL</button>
+            <button id="btn-confirm-ok" class="brass-btn accent-btn" type="button">ABANDON HEIST</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fallback Plain-Text Receipt Modal -->
+      <div id="overlay-receipt" class="overlay hidden" role="dialog" aria-modal="true" aria-label="Copy Receipt" data-i18n-aria="dilemma.receiptModalTitle">
+        <div class="overlay-card settings-shell">
+          <h2 class="display-title" data-i18n="dilemma.receiptModalTitle">HEIST RECEIPT</h2>
+          <textarea id="receipt-textarea" class="receipt-box" readonly rows="5"></textarea>
+          <button id="btn-close-receipt" class="brass-btn primary-btn" type="button" data-i18n="dilemma.receiptModalClose">CLOSE</button>
+        </div>
+      </div>
+
+      <!-- FULL -->
+      <div id="ad-blocker" class="overlay hidden">
+        <div class="overlay-card settings-shell"><p class="sub-copy" data-i18n="adPlaying">Ad playing...</p></div>
+      </div>
+      <!-- /FULL -->
+    </main>
+
+    <!-- Desktop Right Wing (>=740px) -->
+    <aside class="wing right-wing" aria-label="Intel and Controls" data-i18n-aria="a11y.rightWing">
+      <div class="console-panel">
+        <div class="panel-head" data-i18n="hud.heistMap">VAULT MAP</div>
+        <div id="hud-wave-map" class="wave-map"></div>
+      </div>
+
+      <div class="console-panel grow-panel">
+        <div class="panel-head">
+          <span data-i18n="hud.contraptions">CONTRAPTIONS</span>
+          <span id="hud-move-badge" class="badge-chip hidden" data-i18n="hud.freeMove">1 FREE MOVE</span>
+        </div>
+        <div id="hud-contraptions" class="con-list"></div>
+      </div>
+
+      <div class="console-panel controls-panel">
+        <button id="btn-turbo-recall" class="brass-btn accent-btn" type="button">2× TURBO</button>
+        <div class="tool-row">
+          <button id="btn-workshop-quick" class="brass-icon-btn" type="button" title="Workshop" data-i18n-title="a11y.workshop" data-i18n="hud.forgeShort">FORGE</button>
+          <button id="btn-mute-quick" class="brass-icon-btn" type="button" title="Mute" data-i18n-title="a11y.mute">SFX</button>
+          <button id="btn-guide-open" class="brass-icon-btn" type="button" title="How to Play" data-i18n-title="a11y.howToPlay" data-i18n="hud.guideShort">?</button>
+          <button id="btn-pause" class="brass-icon-btn icon-only-btn" type="button" title="Pause (P)" data-i18n-title="a11y.pauseHint" data-i18n-aria="a11y.pause"><svg class="gear-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13.5a7.9 7.9 0 0 0 .06-1.5c0-.51-.02-1.01-.06-1.5l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.4 7.4 0 0 0-2.6-1.5l-.36-2.54a.49.49 0 0 0-.49-.42h-3.84a.49.49 0 0 0-.49.42l-.36 2.54a7.4 7.4 0 0 0-2.6 1.5l-2.39-.96a.5.5 0 0 0-.6.22L2.71 8.28a.5.5 0 0 0 .12.64L4.86 10.5c-.04.49-.06.99-.06 1.5s.02 1.01.06 1.5l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32a.5.5 0 0 0 .6.22l2.39-.96c.78.63 1.66 1.14 2.6 1.5l.36 2.54c.04.24.25.42.49.42h3.84c.24 0 .45-.18.49-.42l.36-2.54c.94-.36 1.82-.87 2.6-1.5l2.39.96a.5.5 0 0 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58ZM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7Z"/></svg></button>
+        </div>
+      </div>
+
+      <!-- FULL -->
+      <div id="banner-desktop" class="banner-slot desktop-banner hidden"></div>
+      <!-- /FULL -->
+    </aside>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

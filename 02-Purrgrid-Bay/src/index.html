@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Purrgrid Bay</title>
+    <style>
+      /*FONTS*/
+      /*STYLE*/
+    </style>
+  </head>
+  <body>
+    <div id="world" aria-hidden="true"></div>
+    <div id="temporary" role="alert" hidden></div>
+    <main id="station">
+      <section class="port">
+        <header>
+          <div class="logo">Purrgrid <b>Bay</b></div>
+          <nav><button id="map"></button><button id="help"></button><button id="settings"></button></nav>
+        </header>
+        <section id="ticket">
+          <div id="ticketTop">
+            <div>
+              <small id="tag"></small>
+              <h1 id="name"></h1>
+            </div>
+            <div id="mica" aria-hidden="true"></div>
+          </div>
+          <div class="cargo">
+            <div id="coin"></div>
+            <strong id="goal"></strong><b id="count"></b>
+          </div>
+          <div class="power">
+            <div class="row"><label for="cells"></label><strong id="units"></strong></div>
+            <div id="cells" role="meter"></div>
+          </div>
+          <div class="forecast">
+            <div><label></label><span id="heading"></span></div>
+            <div id="arrows"></div>
+          </div>
+          <div id="note" role="status"></div>
+        </section>
+        <button id="expert"></button>
+      </section>
+      <section id="machine">
+        <div class="bar">
+          <button id="skipGuide" hidden></button><span id="wallet"></span><span id="moves"></span
+          ><span id="par"></span>
+        </div>
+        <div id="gutter">
+          <div id="board"></div>
+          <div id="tideEdge" aria-hidden="true"></div>
+          <div id="dock"><span></span></div>
+        </div>
+        <div id="recovery" hidden></div>
+        <div class="controls">
+          <button id="undo"></button><button id="retry"></button><button id="hint"></button>
+        </div>
+      </section>
+    </main>
+    <dialog id="panel" aria-labelledby="title"></dialog>
+    <script>
+      /*DATA*/
+      /*CODE*/
+    </script>
+  </body>
+</html>
